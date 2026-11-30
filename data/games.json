@@ -1,27 +1,45 @@
 {
-  "updatedAt": "2026-11-29T16:54:25.879Z",
+  "updatedAt": "2026-11-30T21:19:30.699Z",
   "windowDays": 30,
   "sources": {
     "retail": {
       "ok": true,
       "count": 135,
       "rawCount": 29,
-      "fetchedAt": "2026-11-29T16:54:25.879Z"
+      "fetchedAt": "2026-11-30T21:19:30.699Z"
     },
     "gamefound": {
       "ok": true,
       "count": 32,
-      "rawCount": 39,
-      "fetchedAt": "2026-11-29T16:54:25.879Z"
+      "rawCount": 34,
+      "fetchedAt": "2026-11-30T21:19:30.699Z"
     },
     "kickstarter": {
       "ok": true,
       "count": 0,
       "rawCount": 0,
-      "fetchedAt": "2026-11-29T16:54:25.879Z"
+      "fetchedAt": "2026-11-30T21:19:30.699Z"
     }
   },
   "items": [
+    {
+      "id": "gamefound:e-raptor/new-dice-towers-2026",
+      "source": "gamefound",
+      "title": "e-Raptor Unofficial Deluxe Boxes & UV-Printed Board Game Inserts Nemesis, & Lands of Evershade",
+      "subtitle": null,
+      "publisher": "e-Raptor",
+      "blurb": "Independent e-Raptor accessories compatible with Nemesis, Tainted Grail and Lands of Evershade. Deluxe boxes and dedicated inserts featuring original UV-printed artwork. Not licensed or approved by Awaken Realms.",
+      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13351/c3d06eb2-7f4b-464d-a341-5cc0af08f896.jpg",
+      "url": "https://gamefound.com/projects/e-raptor/new-dice-towers-2026",
+      "date": "2026-11-30",
+      "startDate": "2026-11-30T15:00:00Z",
+      "endDate": "2026-12-14T17:00:00Z",
+      "backers": 35,
+      "goal": 5000,
+      "raised": 6972.31,
+      "currency": "EUR",
+      "percent": 139
+    },
     {
       "id": "gamefound:artist3xd/WhoAmI",
       "source": "gamefound",
@@ -238,14 +256,14 @@
     {
       "id": "retail:481177",
       "source": "retail",
-      "title": "Jaws You’re Gonna Need A Bigger Boat Mini Card Game",
+      "title": "Jaws You're Gonna Need A Bigger Boat Mini Card Game",
       "subtitle": "Jaws You're Gonna Need a bigger Boat! Mini Card Game",
       "publisher": "Ginger Fox Games",
       "blurb": "Play as Jaws or The Orca crew in a tense family card game.",
       "yearPublished": "2026",
       "thumb": "https://cf.geekdo-images.com/p3Fg6AUQeascUlzkvf3w-A__mediacard/img/6EjzLVjZH1Qz2B520EaTmIL9O8g=/0x0:2000x1125/288x162/filters:strip_icc()/pic9853308.jpg",
       "thumb2x": "https://cf.geekdo-images.com/p3Fg6AUQeascUlzkvf3w-A__mediacard@2x/img/di9a3i_HAtxOjP-QJ3IS50oVDQY=/0x0:2000x1125/576x324/filters:strip_icc()/pic9853308.jpg",
-      "url": "https://boardgamegeek.com/boardgame/481177/jaws-you-re-gonna-need-a-bigger-boat-mini-card-gam",
+      "url": "https://boardgamegeek.com/boardgame/481177/jaws-youre-gonna-need-a-bigger-boat-mini-card-game",
       "date": "2026-11-25"
     },
     {
@@ -429,11 +447,11 @@
       "date": "2026-11-24",
       "startDate": "2026-11-24T17:00:00Z",
       "endDate": "2026-12-11T20:00:00Z",
-      "backers": 782,
+      "backers": 812,
       "goal": 3000,
-      "raised": 53775.56,
+      "raised": 56426.23,
       "currency": "EUR",
-      "percent": 1793
+      "percent": 1881
     },
     {
       "id": "gamefound:happy-capy-games/generation-ship",
@@ -447,11 +465,11 @@
       "date": "2026-11-24",
       "startDate": "2026-11-24T16:00:00Z",
       "endDate": "2026-12-09T08:00:00Z",
-      "backers": 266,
+      "backers": 273,
       "goal": 7500,
-      "raised": 14433.27,
+      "raised": 14829.64,
       "currency": "USD",
-      "percent": 192
+      "percent": 198
     },
     {
       "id": "gamefound:aluzinov/low-orbit-online",
@@ -483,11 +501,11 @@
       "date": "2026-11-24",
       "startDate": "2026-11-24T14:00:00Z",
       "endDate": "2026-12-12T21:00:00Z",
-      "backers": 1337,
+      "backers": 1395,
       "goal": 20000,
-      "raised": 161134.06,
+      "raised": 167926.86,
       "currency": "EUR",
-      "percent": 806
+      "percent": 840
     },
     {
       "id": "gamefound:francois-gilles-ricard/Watergate-Public-Enemy",
@@ -501,11 +519,11 @@
       "date": "2026-11-24",
       "startDate": "2026-11-24T15:00:00Z",
       "endDate": "2026-12-15T17:00:00Z",
-      "backers": 145,
+      "backers": 152,
       "goal": 15000,
-      "raised": 8701.6,
+      "raised": 8978.75,
       "currency": "EUR",
-      "percent": 58
+      "percent": 60
     },
     {
       "id": "gamefound:davidzxgame/playland-stars",
@@ -526,24 +544,6 @@
       "percent": 0
     },
     {
-      "id": "gamefound:dot-lab-games/the_lobbyst",
-      "source": "gamefound",
-      "title": "The Lobbyist",
-      "subtitle": null,
-      "publisher": "Dot Lab Games",
-      "blurb": "Forget democracy. In the real game of power, governments change, but lobbyists remain. In The Lobbyist, you are one of them. Your mission is simple, ruthless, and utterly amoral: bend nations to your will. Use every means at your disposal: political influence, slush funds, spies, and complicit states. Bring the other players to their knees by proving your leadership and global strategy. Anything goes, as long as you win.\n\nFor 2 to 4 players. One single objective: total control. Do you have enough “power” for this game?",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/8269/5efd3742-2690-40e4-b06d-1d21895c2b9f.jpeg",
-      "url": "https://gamefound.com/projects/dot-lab-games/the_lobbyst",
-      "date": "2026-11-23",
-      "startDate": "2026-11-23T14:00:00Z",
-      "endDate": "2026-12-23T17:00:00Z",
-      "backers": 21,
-      "goal": 4000,
-      "raised": 1015.24,
-      "currency": "EUR",
-      "percent": 25
-    },
-    {
       "id": "gamefound:ennemis-publics/ennemis-publics-premieres-extensions",
       "source": "gamefound",
       "title": "Ennemis Publics Premières Extensions",
@@ -555,11 +555,11 @@
       "date": "2026-11-19",
       "startDate": "2026-11-19T16:00:00Z",
       "endDate": "2026-12-18T20:03:00Z",
-      "backers": 28,
+      "backers": 33,
       "goal": 3000,
-      "raised": 1001.6,
+      "raised": 1244,
       "currency": "EUR",
-      "percent": 33
+      "percent": 41
     },
     {
       "id": "retail:476086",
@@ -1158,11 +1158,11 @@
       "date": "2026-11-18",
       "startDate": "2026-11-18T16:00:00Z",
       "endDate": "2026-12-09T21:00:00Z",
-      "backers": 15,
+      "backers": 16,
       "goal": 300,
-      "raised": 413.68,
+      "raised": 437.22,
       "currency": "EUR",
-      "percent": 138
+      "percent": 146
     },
     {
       "id": "retail:437101",
@@ -1280,11 +1280,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T14:00:00Z",
       "endDate": "2026-12-03T22:59:00Z",
-      "backers": 481,
+      "backers": 500,
       "goal": 50000,
-      "raised": 124113.15,
+      "raised": 128213.82,
       "currency": "CAD",
-      "percent": 248
+      "percent": 256
     },
     {
       "id": "gamefound:ulisses-spiele/arkane-ermittlungen",
@@ -1298,11 +1298,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T17:00:00Z",
       "endDate": "2026-12-08T17:00:00Z",
-      "backers": 753,
+      "backers": 793,
       "goal": 30000,
-      "raised": 129907.2,
+      "raised": 136457.49,
       "currency": "EUR",
-      "percent": 433
+      "percent": 455
     },
     {
       "id": "gamefound:smart-flamingo/dice-valley",
@@ -1316,11 +1316,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T17:00:00Z",
       "endDate": "2026-12-07T22:59:00Z",
-      "backers": 681,
+      "backers": 701,
       "goal": 5000,
-      "raised": 22687.69,
+      "raised": 23324.89,
       "currency": "EUR",
-      "percent": 454
+      "percent": 466
     },
     {
       "id": "gamefound:phalanx/dust-in-the-wind",
@@ -1334,11 +1334,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:30:00Z",
       "endDate": "2026-12-10T20:30:00Z",
-      "backers": 942,
+      "backers": 948,
       "goal": 30000,
-      "raised": 187162.97,
+      "raised": 187957.93,
       "currency": "EUR",
-      "percent": 624
+      "percent": 627
     },
     {
       "id": "gamefound:gabe-barrett/joe-klipfel-presents-solo-game-of-the-month",
@@ -1352,11 +1352,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:00:00Z",
       "endDate": "2026-12-19T05:00:00Z",
-      "backers": 1758,
+      "backers": 1801,
       "goal": 5000,
-      "raised": 113524.56,
+      "raised": 116127.86,
       "currency": "USD",
-      "percent": 2270
+      "percent": 2323
     },
     {
       "id": "gamefound:dear-euthyphro-studio/sunlits-eulogy",
@@ -1370,11 +1370,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:00:00Z",
       "endDate": "2026-12-17T13:00:00Z",
-      "backers": 352,
+      "backers": 357,
       "goal": 36000,
-      "raised": 25727.97,
+      "raised": 26126.88,
       "currency": "USD",
-      "percent": 71
+      "percent": 73
     },
     {
       "id": "gamefound:LMS/thebreach-reprint-hellcoreexpansion",
@@ -1388,11 +1388,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:00:00Z",
       "endDate": "2026-12-10T22:00:00Z",
-      "backers": 1139,
+      "backers": 1157,
       "goal": 50000,
-      "raised": 187114.85,
+      "raised": 190162.76,
       "currency": "EUR",
-      "percent": 374
+      "percent": 380
     },
     {
       "id": "gamefound:longpack-games--toys/the-longpack-way---how-to-make-a-board-game",
@@ -1406,11 +1406,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T15:00:00Z",
       "endDate": "2026-12-18T15:00:00Z",
-      "backers": 217,
+      "backers": 220,
       "goal": 1000,
-      "raised": 7059.84,
+      "raised": 7118.19,
       "currency": "USD",
-      "percent": 706
+      "percent": 712
     },
     {
       "id": "gamefound:giza-games/biozero-tokyo",
@@ -1424,11 +1424,11 @@
       "date": "2026-11-16",
       "startDate": "2026-11-16T11:00:00Z",
       "endDate": "2026-12-08T11:00:00Z",
-      "backers": 134,
+      "backers": 141,
       "goal": 1000,
-      "raised": 4964.33,
+      "raised": 5301.43,
       "currency": "AUD",
-      "percent": 496
+      "percent": 530
     },
     {
       "id": "gamefound:nettopear/dnowhere",
@@ -1442,11 +1442,11 @@
       "date": "2026-11-16",
       "startDate": "2026-11-16T19:00:00Z",
       "endDate": "2026-12-16T22:59:00Z",
-      "backers": 20,
+      "backers": 19,
       "goal": 25000,
-      "raised": 12112.42,
+      "raised": 10998.42,
       "currency": "EUR",
-      "percent": 48
+      "percent": 44
     },
     {
       "id": "gamefound:maxlock/gunner",
@@ -1478,11 +1478,11 @@
       "date": "2026-11-12",
       "startDate": "2026-11-12T14:00:00Z",
       "endDate": "2026-12-12T15:00:00Z",
-      "backers": 955,
+      "backers": 996,
       "goal": 200000,
-      "raised": 157512.28,
+      "raised": 160717.77,
       "currency": "USD",
-      "percent": 79
+      "percent": 80
     },
     {
       "id": "retail:452493",
@@ -1548,11 +1548,11 @@
       "date": "2026-11-11",
       "startDate": "2026-11-11T16:00:00Z",
       "endDate": "2026-12-15T19:00:00Z",
-      "backers": 63,
+      "backers": 65,
       "goal": 1800,
-      "raised": 1196.28,
+      "raised": 1240.85,
       "currency": "EUR",
-      "percent": 66
+      "percent": 69
     },
     {
       "id": "retail:462941",
@@ -1813,11 +1813,11 @@
       "date": "2026-11-10",
       "startDate": "2026-11-10T17:00:00Z",
       "endDate": "2026-12-01T17:00:00Z",
-      "backers": 2206,
+      "backers": 2551,
       "goal": 50000,
-      "raised": 342572.36,
+      "raised": 392569.21,
       "currency": "EUR",
-      "percent": 685
+      "percent": 785
     },
     {
       "id": "gamefound:wolf-storm-entertainment/red-alert-new-world-order",
@@ -1831,11 +1831,11 @@
       "date": "2026-11-10",
       "startDate": "2026-11-10T14:00:00Z",
       "endDate": "2026-12-01T14:00:00Z",
-      "backers": 115,
+      "backers": 119,
       "goal": 40000,
-      "raised": 67447.49,
+      "raised": 69321.77,
       "currency": "GBP",
-      "percent": 169
+      "percent": 173
     },
     {
       "id": "gamefound:alex--spherechild/spherechild-vierte-edition",
@@ -1849,11 +1849,11 @@
       "date": "2026-11-10",
       "startDate": "2026-11-10T17:00:00Z",
       "endDate": "2026-12-15T22:59:00Z",
-      "backers": 23,
+      "backers": 24,
       "goal": 2500,
-      "raised": 3049.2,
+      "raised": 3177.6,
       "currency": "EUR",
-      "percent": 122
+      "percent": 127
     },
     {
       "id": "gamefound:pendragon-game-studio-srl/the-thing-the-boardgame--the-cardgame",
@@ -1867,11 +1867,11 @@
       "date": "2026-11-10",
       "startDate": "2026-11-10T16:00:00Z",
       "endDate": "2026-12-01T16:00:00Z",
-      "backers": 4240,
+      "backers": 4688,
       "goal": 40000,
-      "raised": 600964.1,
+      "raised": 661416.56,
       "currency": "EUR",
-      "percent": 1502
+      "percent": 1654
     },
     {
       "id": "gamefound:milecode/somewhere-else",
@@ -2007,11 +2007,11 @@
       "date": "2026-11-04",
       "startDate": "2026-11-04T17:00:00Z",
       "endDate": "2026-12-02T17:00:00Z",
-      "backers": 10,
+      "backers": 11,
       "goal": 5000,
-      "raised": 325,
+      "raised": 384.5,
       "currency": "EUR",
-      "percent": 7
+      "percent": 8
     },
     {
       "id": "retail:455224",
