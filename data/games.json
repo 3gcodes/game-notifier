@@ -1,27 +1,226 @@
 {
-  "updatedAt": "2026-11-30T21:19:30.699Z",
+  "updatedAt": "2026-12-02T05:42:52.388Z",
   "windowDays": 30,
   "sources": {
     "retail": {
-      "ok": true,
+      "ok": false,
       "count": 135,
-      "rawCount": 29,
-      "fetchedAt": "2026-11-30T21:19:30.699Z"
+      "error": "HTTP 404 for https://api.geekdo.com/api/newreleases",
+      "fetchedAt": "2026-11-30T21:19:30.699Z",
+      "staleSince": "2026-11-30T21:19:30.699Z"
     },
     "gamefound": {
       "ok": true,
-      "count": 32,
-      "rawCount": 34,
-      "fetchedAt": "2026-11-30T21:19:30.699Z"
+      "count": 39,
+      "rawCount": 40,
+      "fetchedAt": "2026-12-02T05:42:52.388Z"
     },
     "kickstarter": {
       "ok": true,
       "count": 0,
       "rawCount": 0,
-      "fetchedAt": "2026-11-30T21:19:30.699Z"
+      "fetchedAt": "2026-12-02T05:42:52.388Z"
     }
   },
   "items": [
+    {
+      "id": "gamefound:akuma-shielding/akuma-shielding-season-3",
+      "source": "gamefound",
+      "title": "Akuma Shielding Season 3",
+      "subtitle": null,
+      "publisher": "Akuma Shielding",
+      "blurb": "Las mejores fundas Premium para cartas del mercado están de vuelta! The best Premium Sleeves on the market are back!",
+      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/12988/694746b2-1012-4e61-a15b-a02511d1df5f.jpg",
+      "url": "https://gamefound.com/projects/akuma-shielding/akuma-shielding-season-3",
+      "date": "2026-12-01",
+      "startDate": "2026-12-01T16:00:00Z",
+      "endDate": "2026-12-20T16:00:00Z",
+      "backers": 47,
+      "goal": 15000,
+      "raised": 3823.74,
+      "currency": "EUR",
+      "percent": 25
+    },
+    {
+      "id": "gamefound:yeast-games/all-cats-are-beautiful",
+      "source": "gamefound",
+      "title": "All Cats are Beautiful",
+      "subtitle": null,
+      "publisher": "Yeast Games",
+      "blurb": "Inspired by Orwell's 1984, All Cats Are Beautiful is a game where players control working-class districts, influence rival revolutionary factions, and compete to get their own neighbourhood spruced up after the revolution.",
+      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/8304/ad544e7c-8d97-40ad-aa43-fd3e89c10498.png",
+      "url": "https://gamefound.com/projects/yeast-games/all-cats-are-beautiful",
+      "date": "2026-12-01",
+      "startDate": "2026-12-01T17:00:00Z",
+      "endDate": "2026-12-20T20:00:00Z",
+      "backers": 36,
+      "goal": 5000,
+      "raised": 1267,
+      "currency": "EUR",
+      "percent": 25
+    },
+    {
+      "id": "gamefound:tabletopupgrades/d100-npc-workbook--create-compelling-characters-with-ease",
+      "source": "gamefound",
+      "title": "D100 NPC Workbook – Create Compelling NPCs & Side Quests, No Screens Required!",
+      "subtitle": null,
+      "publisher": "Tabletopupgrades",
+      "blurb": "D100 tables and worksheets to create memorable NPCs and side quests on the fly. A relaxing, hands-on experience, with no screens required!",
+      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13267/6013c5bf-460b-450e-be37-f24ea206aec9.jpg",
+      "url": "https://gamefound.com/projects/tabletopupgrades/d100-npc-workbook--create-compelling-characters-with-ease",
+      "date": "2026-12-01",
+      "startDate": "2026-12-01T00:00:00Z",
+      "endDate": "2026-12-17T00:00:00Z",
+      "backers": 17,
+      "goal": 40,
+      "raised": 231.54,
+      "currency": "GBP",
+      "percent": 579
+    },
+    {
+      "id": "gamefound:besi/kingdoms-tcg--the-expansion",
+      "source": "gamefound",
+      "title": "KINGDOMS TCG | EXPANDED DOMAIN",
+      "subtitle": null,
+      "publisher": "B-E-S-I / Jacob Blake / John Kingdoms",
+      "blurb": "FEEL LIKE A TRUE KING OR QUEEN! | CHOOSE YOUR FACTIONS! | COMMAND YOUR ROYAL COURT! |  GROW YOUR KINGDOM BY COLLECTING CARDS! | DEFEAT YOUR FRIENDS! | THE CHOICE IS YOURS IN THIS TRADITIONAL TRADING CARD GAME!",
+      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13041/da5d4ce4-97b0-4b2f-aa1d-c630622bd5a3.png",
+      "url": "https://gamefound.com/projects/besi/kingdoms-tcg--the-expansion",
+      "date": "2026-12-01",
+      "startDate": "2026-12-01T21:30:00Z",
+      "endDate": "2027-01-01T03:29:00Z",
+      "backers": 4,
+      "goal": 6000,
+      "raised": 2500.5,
+      "currency": "CAD",
+      "percent": 42
+    },
+    {
+      "id": "gamefound:yb-workshop/mortal-ground",
+      "source": "gamefound",
+      "title": "Mortal Ground: A Survival-Horror TTRPG",
+      "subtitle": null,
+      "publisher": "YB Workshop",
+      "blurb": "A brutal survival-horror TTRPG. Face terrifying creatures, contamination, and lasting injuries in a hostile world. Choose what is worth the risk and when to retreat. Danger can be understood, but never made safe.",
+      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13525/bf3123b1-44e1-44ca-9171-e911f95648ea.png",
+      "url": "https://gamefound.com/projects/yb-workshop/mortal-ground",
+      "date": "2026-12-01",
+      "startDate": "2026-12-01T17:00:00Z",
+      "endDate": "2026-12-16T03:00:00Z",
+      "backers": 19,
+      "goal": 1000,
+      "raised": 1576.6,
+      "currency": "EUR",
+      "percent": 158
+    },
+    {
+      "id": "gamefound:awaken-realms/scoundrels",
+      "source": "gamefound",
+      "title": "Scoundrels",
+      "subtitle": null,
+      "publisher": "Awaken Realms",
+      "blurb": "Set in the gritty fantasy world of Lands of Evershade. Scoundrels is a fully cooperative, stealth-driven dungeon crawler where you and your crew take on the roles of thieves.",
+      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/8527/9c8e8e69-167a-49a5-9dae-79f11c34a9a0.jpg",
+      "url": "https://gamefound.com/projects/awaken-realms/scoundrels",
+      "date": "2026-12-01",
+      "startDate": "2026-12-01T17:00:00Z",
+      "endDate": "2026-12-22T19:00:00Z",
+      "backers": 3199,
+      "goal": 50000,
+      "raised": 893271.92,
+      "currency": "EUR",
+      "percent": 1787
+    },
+    {
+      "id": "gamefound:saltandpepper/the-book-women",
+      "source": "gamefound",
+      "title": "The Book Women",
+      "subtitle": null,
+      "publisher": "SaltandPepper",
+      "blurb": "Become one of the legendary Book Women who carried books on horseback through Appalachia during the Great Depression. Deliver books, build libraries, and support local communities in this strategic 1–4 player eurogame.",
+      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/11564/a0cfed23-1b53-4c59-99e8-c2a3e28ab19e.jpg",
+      "url": "https://gamefound.com/projects/saltandpepper/the-book-women",
+      "date": "2026-12-01",
+      "startDate": "2026-12-01T15:00:00Z",
+      "endDate": "2027-01-07T15:00:00Z",
+      "backers": 834,
+      "goal": 15000,
+      "raised": 47804.5,
+      "currency": "EUR",
+      "percent": 319
+    },
+    {
+      "id": "gamefound:teetotum-game-studios/the-caroling-challenge",
+      "source": "gamefound",
+      "title": "The Caroling Challenge",
+      "subtitle": null,
+      "publisher": "Teetotum Game Studios",
+      "blurb": "Go door-to-door singing Christmas carols more clearly and in tune than anyone else. But be careful - the more you sing, the more grumpy neighbours will complain and try to stop you!",
+      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13423/98984421-699f-4bcd-ba81-f637ddf40412.png",
+      "url": "https://gamefound.com/projects/teetotum-game-studios/the-caroling-challenge",
+      "date": "2026-12-01",
+      "startDate": "2026-12-01T15:00:00Z",
+      "endDate": "2026-12-18T19:00:00Z",
+      "backers": 29,
+      "goal": 300,
+      "raised": 828.96,
+      "currency": "EUR",
+      "percent": 276
+    },
+    {
+      "id": "gamefound:sumerian-games/the-final-curse-of-dracula",
+      "source": "gamefound",
+      "title": "The Final Curse of Dracula",
+      "subtitle": null,
+      "publisher": "Sumerian Games",
+      "blurb": "A 1 vs All party game of hidden roles where you have to find out who Dracula is and kill him before he turns everyone else into Vampires.",
+      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/5895/bb46693f-0e1a-4533-9f89-0477a71a35a3.jpg",
+      "url": "https://gamefound.com/projects/sumerian-games/the-final-curse-of-dracula",
+      "date": "2026-12-01",
+      "startDate": "2026-12-01T14:00:00Z",
+      "endDate": "2027-01-14T00:00:00Z",
+      "backers": 17,
+      "goal": 7000,
+      "raised": 526.8,
+      "currency": "GBP",
+      "percent": 8
+    },
+    {
+      "id": "gamefound:buer-games/the-narrowing-coast",
+      "source": "gamefound",
+      "title": "The Narrowing Coast: A CARNIVORE 2 Player Starter Set",
+      "subtitle": null,
+      "publisher": "Buer Games",
+      "blurb": "Two predators. One herd. Not enough meat for both. The two-player starter set for CARNIVORE, the dinosaur skirmish game.",
+      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13658/dedd76f5-f098-493f-9628-ca90ed3f634e.png",
+      "url": "https://gamefound.com/projects/buer-games/the-narrowing-coast",
+      "date": "2026-12-01",
+      "startDate": "2026-12-01T16:00:00Z",
+      "endDate": "2026-12-16T16:00:00Z",
+      "backers": 46,
+      "goal": 0,
+      "raised": 10210.4,
+      "currency": "USD",
+      "percent": null
+    },
+    {
+      "id": "gamefound:skykingdomgames/the-waste-of-parts-siren-signals",
+      "source": "gamefound",
+      "title": "The Waste of Parts: Siren Signals",
+      "subtitle": null,
+      "publisher": "Sky Kingdom Games",
+      "blurb": "One evening. Countless paths. Command a giant Mech in a cooperative survival game for 1–5 players, now with branching narratives in Siren Signals. New and returning players welcome—get the base game and expansion!",
+      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13247/bebb33f1-7130-40d8-b8c1-54534d577569.jpg",
+      "url": "https://gamefound.com/projects/skykingdomgames/the-waste-of-parts-siren-signals",
+      "date": "2026-12-01",
+      "startDate": "2026-12-01T16:00:00Z",
+      "endDate": "2026-12-19T05:59:00Z",
+      "backers": 427,
+      "goal": 43000,
+      "raised": 45337.67,
+      "currency": "USD",
+      "percent": 105
+    },
     {
       "id": "gamefound:e-raptor/new-dice-towers-2026",
       "source": "gamefound",
@@ -34,11 +233,11 @@
       "date": "2026-11-30",
       "startDate": "2026-11-30T15:00:00Z",
       "endDate": "2026-12-14T17:00:00Z",
-      "backers": 35,
+      "backers": 51,
       "goal": 5000,
-      "raised": 6972.31,
+      "raised": 10141.11,
       "currency": "EUR",
-      "percent": 139
+      "percent": 203
     },
     {
       "id": "gamefound:artist3xd/WhoAmI",
@@ -447,11 +646,11 @@
       "date": "2026-11-24",
       "startDate": "2026-11-24T17:00:00Z",
       "endDate": "2026-12-11T20:00:00Z",
-      "backers": 812,
+      "backers": 835,
       "goal": 3000,
-      "raised": 56426.23,
+      "raised": 57981.88,
       "currency": "EUR",
-      "percent": 1881
+      "percent": 1933
     },
     {
       "id": "gamefound:happy-capy-games/generation-ship",
@@ -465,11 +664,11 @@
       "date": "2026-11-24",
       "startDate": "2026-11-24T16:00:00Z",
       "endDate": "2026-12-09T08:00:00Z",
-      "backers": 273,
+      "backers": 291,
       "goal": 7500,
-      "raised": 14829.64,
+      "raised": 15789.82,
       "currency": "USD",
-      "percent": 198
+      "percent": 211
     },
     {
       "id": "gamefound:aluzinov/low-orbit-online",
@@ -501,11 +700,11 @@
       "date": "2026-11-24",
       "startDate": "2026-11-24T14:00:00Z",
       "endDate": "2026-12-12T21:00:00Z",
-      "backers": 1395,
+      "backers": 1452,
       "goal": 20000,
-      "raised": 167926.86,
+      "raised": 175401.66,
       "currency": "EUR",
-      "percent": 840
+      "percent": 877
     },
     {
       "id": "gamefound:francois-gilles-ricard/Watergate-Public-Enemy",
@@ -519,11 +718,11 @@
       "date": "2026-11-24",
       "startDate": "2026-11-24T15:00:00Z",
       "endDate": "2026-12-15T17:00:00Z",
-      "backers": 152,
+      "backers": 156,
       "goal": 15000,
-      "raised": 8978.75,
+      "raised": 9153.81,
       "currency": "EUR",
-      "percent": 60
+      "percent": 61
     },
     {
       "id": "gamefound:davidzxgame/playland-stars",
@@ -1158,11 +1357,11 @@
       "date": "2026-11-18",
       "startDate": "2026-11-18T16:00:00Z",
       "endDate": "2026-12-09T21:00:00Z",
-      "backers": 16,
+      "backers": 17,
       "goal": 300,
-      "raised": 437.22,
+      "raised": 459.22,
       "currency": "EUR",
-      "percent": 146
+      "percent": 153
     },
     {
       "id": "retail:437101",
@@ -1280,11 +1479,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T14:00:00Z",
       "endDate": "2026-12-03T22:59:00Z",
-      "backers": 500,
+      "backers": 553,
       "goal": 50000,
-      "raised": 128213.82,
+      "raised": 142679.94,
       "currency": "CAD",
-      "percent": 256
+      "percent": 285
     },
     {
       "id": "gamefound:ulisses-spiele/arkane-ermittlungen",
@@ -1298,11 +1497,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T17:00:00Z",
       "endDate": "2026-12-08T17:00:00Z",
-      "backers": 793,
+      "backers": 840,
       "goal": 30000,
-      "raised": 136457.49,
+      "raised": 144033.35,
       "currency": "EUR",
-      "percent": 455
+      "percent": 480
     },
     {
       "id": "gamefound:smart-flamingo/dice-valley",
@@ -1316,11 +1515,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T17:00:00Z",
       "endDate": "2026-12-07T22:59:00Z",
-      "backers": 701,
+      "backers": 731,
       "goal": 5000,
-      "raised": 23324.89,
+      "raised": 24280.89,
       "currency": "EUR",
-      "percent": 466
+      "percent": 486
     },
     {
       "id": "gamefound:phalanx/dust-in-the-wind",
@@ -1334,11 +1533,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:30:00Z",
       "endDate": "2026-12-10T20:30:00Z",
-      "backers": 948,
+      "backers": 980,
       "goal": 30000,
-      "raised": 187957.93,
+      "raised": 193581.37,
       "currency": "EUR",
-      "percent": 627
+      "percent": 645
     },
     {
       "id": "gamefound:gabe-barrett/joe-klipfel-presents-solo-game-of-the-month",
@@ -1352,11 +1551,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:00:00Z",
       "endDate": "2026-12-19T05:00:00Z",
-      "backers": 1801,
+      "backers": 1889,
       "goal": 5000,
-      "raised": 116127.86,
+      "raised": 121695.77,
       "currency": "USD",
-      "percent": 2323
+      "percent": 2434
     },
     {
       "id": "gamefound:dear-euthyphro-studio/sunlits-eulogy",
@@ -1370,9 +1569,9 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:00:00Z",
       "endDate": "2026-12-17T13:00:00Z",
-      "backers": 357,
+      "backers": 361,
       "goal": 36000,
-      "raised": 26126.88,
+      "raised": 26411.63,
       "currency": "USD",
       "percent": 73
     },
@@ -1388,11 +1587,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:00:00Z",
       "endDate": "2026-12-10T22:00:00Z",
-      "backers": 1157,
+      "backers": 1188,
       "goal": 50000,
-      "raised": 190162.76,
+      "raised": 194981.71,
       "currency": "EUR",
-      "percent": 380
+      "percent": 390
     },
     {
       "id": "gamefound:longpack-games--toys/the-longpack-way---how-to-make-a-board-game",
@@ -1406,11 +1605,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T15:00:00Z",
       "endDate": "2026-12-18T15:00:00Z",
-      "backers": 220,
+      "backers": 226,
       "goal": 1000,
-      "raised": 7118.19,
+      "raised": 7293.22,
       "currency": "USD",
-      "percent": 712
+      "percent": 729
     },
     {
       "id": "gamefound:giza-games/biozero-tokyo",
@@ -1419,16 +1618,16 @@
       "subtitle": null,
       "publisher": "Giza Games",
       "blurb": "In this survival Print-and-Play (PnP) game, you're trapped in zombie-infested Tokyo, scavenging for weapons, fighting off zombies, and find a way out before time runs out.",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13309/7792ad72-f1cd-49ba-8264-502b49ecdcb0.jpg",
+      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13309/f071646b-02de-4495-b62e-0e14e2fbc568.jpg",
       "url": "https://gamefound.com/projects/giza-games/biozero-tokyo",
       "date": "2026-11-16",
       "startDate": "2026-11-16T11:00:00Z",
       "endDate": "2026-12-08T11:00:00Z",
-      "backers": 141,
+      "backers": 155,
       "goal": 1000,
-      "raised": 5301.43,
+      "raised": 5765.72,
       "currency": "AUD",
-      "percent": 530
+      "percent": 577
     },
     {
       "id": "gamefound:nettopear/dnowhere",
@@ -1478,11 +1677,11 @@
       "date": "2026-11-12",
       "startDate": "2026-11-12T14:00:00Z",
       "endDate": "2026-12-12T15:00:00Z",
-      "backers": 996,
+      "backers": 1032,
       "goal": 200000,
-      "raised": 160717.77,
+      "raised": 164994.4,
       "currency": "USD",
-      "percent": 80
+      "percent": 82
     },
     {
       "id": "retail:452493",
@@ -1802,42 +2001,6 @@
       "date": "2026-11-11"
     },
     {
-      "id": "gamefound:funtails-gmbh/feed-the-kraken-sea-of-shadows",
-      "source": "gamefound",
-      "title": "Feed the Kraken: Black Box & Sea of Shadows",
-      "subtitle": null,
-      "publisher": "Funtails GmbH",
-      "blurb": "Set sail on a new, even more dangerous journey across the Sea of Shadows with this highly anticipated Feed the Kraken expansion!",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/6398/ed15fa6d-e04a-436b-84b6-3a3cefb9f2ca.png",
-      "url": "https://gamefound.com/projects/funtails-gmbh/feed-the-kraken-sea-of-shadows",
-      "date": "2026-11-10",
-      "startDate": "2026-11-10T17:00:00Z",
-      "endDate": "2026-12-01T17:00:00Z",
-      "backers": 2551,
-      "goal": 50000,
-      "raised": 392569.21,
-      "currency": "EUR",
-      "percent": 785
-    },
-    {
-      "id": "gamefound:wolf-storm-entertainment/red-alert-new-world-order",
-      "source": "gamefound",
-      "title": "Red Alert new World order",
-      "subtitle": null,
-      "publisher": "Wolf Storm Entertainment",
-      "blurb": "A world reborn, a war renewed.\nThe old alliances have fractured, and a new conflict has begun. In this deep-strategy board game, players take command of rising factions in an alternate history where the balance of power is up for grabs. Through military conquest, political maneuvering, and technological advancements, only the most cunning leader will survive the chaos and forge a new world order.",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/5330/abe45ed2-f9e1-4e5a-8262-312eeadc0a29.png",
-      "url": "https://gamefound.com/projects/wolf-storm-entertainment/red-alert-new-world-order",
-      "date": "2026-11-10",
-      "startDate": "2026-11-10T14:00:00Z",
-      "endDate": "2026-12-01T14:00:00Z",
-      "backers": 119,
-      "goal": 40000,
-      "raised": 69321.77,
-      "currency": "GBP",
-      "percent": 173
-    },
-    {
       "id": "gamefound:alex--spherechild/spherechild-vierte-edition",
       "source": "gamefound",
       "title": "Spherechild - Vierte Edition",
@@ -1854,24 +2017,6 @@
       "raised": 3177.6,
       "currency": "EUR",
       "percent": 127
-    },
-    {
-      "id": "gamefound:pendragon-game-studio-srl/the-thing-the-boardgame--the-cardgame",
-      "source": "gamefound",
-      "title": "The Thing: The Boardgame & The Cardgame",
-      "subtitle": null,
-      "publisher": "Pendragon Game Studio srl",
-      "blurb": "The official board game and card game based on the 1982 cult movie.",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/10031/70fed4be-3f15-4d8b-ba54-b6b719be76f5.png",
-      "url": "https://gamefound.com/projects/pendragon-game-studio-srl/the-thing-the-boardgame--the-cardgame",
-      "date": "2026-11-10",
-      "startDate": "2026-11-10T16:00:00Z",
-      "endDate": "2026-12-01T16:00:00Z",
-      "backers": 4688,
-      "goal": 40000,
-      "raised": 661416.56,
-      "currency": "EUR",
-      "percent": 1654
     },
     {
       "id": "gamefound:milecode/somewhere-else",
@@ -2007,11 +2152,11 @@
       "date": "2026-11-04",
       "startDate": "2026-11-04T17:00:00Z",
       "endDate": "2026-12-02T17:00:00Z",
-      "backers": 11,
+      "backers": 23,
       "goal": 5000,
-      "raised": 384.5,
+      "raised": 664.5,
       "currency": "EUR",
-      "percent": 8
+      "percent": 13
     },
     {
       "id": "retail:455224",
@@ -2311,11 +2456,11 @@
       "date": "2026-11-02",
       "startDate": "2026-11-02T05:59:00Z",
       "endDate": "2026-12-05T06:00:00Z",
-      "backers": 19,
+      "backers": 20,
       "goal": 6000,
-      "raised": 1245.64,
+      "raised": 1446.75,
       "currency": "USD",
-      "percent": 21
+      "percent": 24
     },
     {
       "id": "gamefound:hclivess/true-wind-the-sailing-sim-where-the-boat-is-computed",
@@ -2333,24 +2478,6 @@
       "goal": 25000,
       "raised": 237.6,
       "currency": "EUR",
-      "percent": 1
-    },
-    {
-      "id": "gamefound:geektogethergg/platform",
-      "source": "gamefound",
-      "title": "GeekTogether.gg",
-      "subtitle": null,
-      "publisher": "GeekTogether.gg",
-      "blurb": "Play More! GeekTogether.gg is the community platform built for tabletop gamers and gaming venues to find each other, schedule sessions, and connect — every day, everywhere, all the time. No need to wait for the next convention to schedule games, find players, or promote your venue. After all, what good are all those games, dice, minis, and cards if you can't find the right people to play with?",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/11776/7c5f6305-d37d-4acf-8e3b-3574f8a355be.png",
-      "url": "https://gamefound.com/projects/geektogethergg/platform",
-      "date": "2026-11-01",
-      "startDate": "2026-11-01T05:00:00Z",
-      "endDate": "2026-12-01T05:59:00Z",
-      "backers": 3,
-      "goal": 30000,
-      "raised": 205,
-      "currency": "USD",
       "percent": 1
     }
   ]
