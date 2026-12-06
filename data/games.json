@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T17:07:25.512Z",
+  "updatedAt": "2026-12-06T17:01:45.812Z",
   "windowDays": 30,
   "sources": {
     "retail": {
@@ -13,13 +13,13 @@
       "ok": true,
       "count": 36,
       "rawCount": 37,
-      "fetchedAt": "2026-12-05T17:07:25.512Z"
+      "fetchedAt": "2026-12-06T17:01:45.812Z"
     },
     "kickstarter": {
       "ok": true,
       "count": 0,
       "rawCount": 0,
-      "fetchedAt": "2026-12-05T17:07:25.512Z"
+      "fetchedAt": "2026-12-06T17:01:45.812Z"
     }
   },
   "items": [
@@ -35,11 +35,11 @@
       "date": "2026-12-02",
       "startDate": "2026-12-02T18:00:00Z",
       "endDate": "2026-12-22T18:00:00Z",
-      "backers": 447,
+      "backers": 459,
       "goal": 18750,
-      "raised": 42701.58,
+      "raised": 43853.23,
       "currency": "EUR",
-      "percent": 228
+      "percent": 234
     },
     {
       "id": "gamefound:fenn-the-stray/krampus-and-the-stolen-bell",
@@ -71,9 +71,9 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T16:00:00Z",
       "endDate": "2026-12-20T16:00:00Z",
-      "backers": 69,
+      "backers": 68,
       "goal": 15000,
-      "raised": 6486,
+      "raised": 6426.1,
       "currency": "EUR",
       "percent": 43
     },
@@ -89,11 +89,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
       "endDate": "2026-12-20T20:00:00Z",
-      "backers": 69,
+      "backers": 73,
       "goal": 5000,
-      "raised": 2575.4,
+      "raised": 2698.4,
       "currency": "EUR",
-      "percent": 52
+      "percent": 54
     },
     {
       "id": "gamefound:tabletopupgrades/d100-npc-workbook--create-compelling-characters-with-ease",
@@ -143,11 +143,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
       "endDate": "2026-12-16T03:00:00Z",
-      "backers": 27,
+      "backers": 30,
       "goal": 1000,
-      "raised": 1943.6,
+      "raised": 2056.6,
       "currency": "EUR",
-      "percent": 194
+      "percent": 206
     },
     {
       "id": "gamefound:awaken-realms/scoundrels",
@@ -161,11 +161,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
       "endDate": "2026-12-22T19:00:00Z",
-      "backers": 4565,
+      "backers": 4791,
       "goal": 50000,
-      "raised": 1255946.9,
+      "raised": 1317275.57,
       "currency": "EUR",
-      "percent": 2512
+      "percent": 2635
     },
     {
       "id": "gamefound:saltandpepper/the-book-women",
@@ -179,11 +179,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T15:00:00Z",
       "endDate": "2027-01-07T15:00:00Z",
-      "backers": 1204,
+      "backers": 1275,
       "goal": 15000,
-      "raised": 70920.3,
+      "raised": 75335.25,
       "currency": "EUR",
-      "percent": 473
+      "percent": 502
     },
     {
       "id": "gamefound:teetotum-game-studios/the-caroling-challenge",
@@ -197,11 +197,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T15:00:00Z",
       "endDate": "2026-12-18T19:00:00Z",
-      "backers": 39,
+      "backers": 41,
       "goal": 300,
-      "raised": 1232.57,
+      "raised": 1266.17,
       "currency": "EUR",
-      "percent": 411
+      "percent": 422
     },
     {
       "id": "gamefound:sumerian-games/the-final-curse-of-dracula",
@@ -233,9 +233,9 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T16:00:00Z",
       "endDate": "2026-12-16T16:00:00Z",
-      "backers": 55,
+      "backers": 57,
       "goal": 0,
-      "raised": 13178.78,
+      "raised": 13440.78,
       "currency": "USD",
       "percent": null
     },
@@ -251,11 +251,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T16:00:00Z",
       "endDate": "2026-12-19T05:59:00Z",
-      "backers": 549,
+      "backers": 560,
       "goal": 43000,
-      "raised": 58717.35,
+      "raised": 60349.64,
       "currency": "USD",
-      "percent": 137
+      "percent": 140
     },
     {
       "id": "gamefound:e-raptor/new-dice-towers-2026",
@@ -269,11 +269,11 @@
       "date": "2026-11-30",
       "startDate": "2026-11-30T15:00:00Z",
       "endDate": "2026-12-14T17:00:00Z",
-      "backers": 83,
+      "backers": 90,
       "goal": 5000,
-      "raised": 15841.71,
+      "raised": 16887.29,
       "currency": "EUR",
-      "percent": 317
+      "percent": 338
     },
     {
       "id": "gamefound:artist3xd/WhoAmI",
@@ -682,11 +682,11 @@
       "date": "2026-11-24",
       "startDate": "2026-11-24T17:00:00Z",
       "endDate": "2026-12-11T20:00:00Z",
-      "backers": 920,
+      "backers": 942,
       "goal": 3000,
-      "raised": 64447.77,
+      "raised": 66189.82,
       "currency": "EUR",
-      "percent": 2148
+      "percent": 2206
     },
     {
       "id": "gamefound:happy-capy-games/generation-ship",
@@ -700,11 +700,11 @@
       "date": "2026-11-24",
       "startDate": "2026-11-24T16:00:00Z",
       "endDate": "2026-12-09T08:00:00Z",
-      "backers": 324,
+      "backers": 336,
       "goal": 7500,
-      "raised": 17515.54,
+      "raised": 18212.24,
       "currency": "USD",
-      "percent": 234
+      "percent": 243
     },
     {
       "id": "gamefound:aluzinov/low-orbit-online",
@@ -736,11 +736,11 @@
       "date": "2026-11-24",
       "startDate": "2026-11-24T14:00:00Z",
       "endDate": "2026-12-12T21:00:00Z",
-      "backers": 1596,
+      "backers": 1618,
       "goal": 20000,
-      "raised": 192498.86,
+      "raised": 196033.26,
       "currency": "EUR",
-      "percent": 962
+      "percent": 980
     },
     {
       "id": "gamefound:francois-gilles-ricard/Watergate-Public-Enemy",
@@ -754,9 +754,9 @@
       "date": "2026-11-24",
       "startDate": "2026-11-24T15:00:00Z",
       "endDate": "2026-12-15T17:00:00Z",
-      "backers": 162,
+      "backers": 161,
       "goal": 15000,
-      "raised": 9638.26,
+      "raised": 9649.85,
       "currency": "EUR",
       "percent": 64
     },
@@ -1393,11 +1393,11 @@
       "date": "2026-11-18",
       "startDate": "2026-11-18T16:00:00Z",
       "endDate": "2026-12-09T21:00:00Z",
-      "backers": 17,
+      "backers": 18,
       "goal": 300,
-      "raised": 459.22,
+      "raised": 482.76,
       "currency": "EUR",
-      "percent": 153
+      "percent": 161
     },
     {
       "id": "retail:437101",
@@ -1515,11 +1515,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T17:00:00Z",
       "endDate": "2026-12-08T17:00:00Z",
-      "backers": 966,
+      "backers": 996,
       "goal": 30000,
-      "raised": 164678.68,
+      "raised": 169944.67,
       "currency": "EUR",
-      "percent": 549
+      "percent": 566
     },
     {
       "id": "gamefound:smart-flamingo/dice-valley",
@@ -1533,11 +1533,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T17:00:00Z",
       "endDate": "2026-12-07T22:59:00Z",
-      "backers": 823,
+      "backers": 881,
       "goal": 5000,
-      "raised": 27448.08,
+      "raised": 29181.07,
       "currency": "EUR",
-      "percent": 549
+      "percent": 584
     },
     {
       "id": "gamefound:phalanx/dust-in-the-wind",
@@ -1551,11 +1551,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:30:00Z",
       "endDate": "2026-12-10T20:30:00Z",
-      "backers": 1042,
+      "backers": 1069,
       "goal": 30000,
-      "raised": 208904.73,
+      "raised": 214935.11,
       "currency": "EUR",
-      "percent": 696
+      "percent": 716
     },
     {
       "id": "gamefound:gabe-barrett/joe-klipfel-presents-solo-game-of-the-month",
@@ -1569,11 +1569,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:00:00Z",
       "endDate": "2026-12-19T05:00:00Z",
-      "backers": 2086,
+      "backers": 2123,
       "goal": 5000,
-      "raised": 134746.78,
+      "raised": 137507.53,
       "currency": "USD",
-      "percent": 2695
+      "percent": 2750
     },
     {
       "id": "gamefound:dear-euthyphro-studio/sunlits-eulogy",
@@ -1587,11 +1587,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:00:00Z",
       "endDate": "2026-12-17T13:00:00Z",
-      "backers": 366,
+      "backers": 365,
       "goal": 36000,
-      "raised": 26824.63,
+      "raised": 26732.17,
       "currency": "USD",
-      "percent": 75
+      "percent": 74
     },
     {
       "id": "gamefound:LMS/thebreach-reprint-hellcoreexpansion",
@@ -1605,11 +1605,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:00:00Z",
       "endDate": "2026-12-10T22:00:00Z",
-      "backers": 1241,
+      "backers": 1256,
       "goal": 50000,
-      "raised": 206738.8,
+      "raised": 209751.89,
       "currency": "EUR",
-      "percent": 413
+      "percent": 420
     },
     {
       "id": "gamefound:longpack-games--toys/the-longpack-way---how-to-make-a-board-game",
@@ -1623,11 +1623,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T15:00:00Z",
       "endDate": "2026-12-18T15:00:00Z",
-      "backers": 233,
+      "backers": 235,
       "goal": 1000,
-      "raised": 7537.33,
+      "raised": 7604.31,
       "currency": "USD",
-      "percent": 754
+      "percent": 760
     },
     {
       "id": "gamefound:giza-games/biozero-tokyo",
@@ -1641,11 +1641,11 @@
       "date": "2026-11-16",
       "startDate": "2026-11-16T11:00:00Z",
       "endDate": "2026-12-08T11:00:00Z",
-      "backers": 175,
+      "backers": 186,
       "goal": 1000,
-      "raised": 6550.67,
+      "raised": 6890.47,
       "currency": "AUD",
-      "percent": 655
+      "percent": 689
     },
     {
       "id": "gamefound:nettopear/dnowhere",
@@ -1695,11 +1695,11 @@
       "date": "2026-11-12",
       "startDate": "2026-11-12T14:00:00Z",
       "endDate": "2026-12-12T15:00:00Z",
-      "backers": 1133,
+      "backers": 1156,
       "goal": 200000,
-      "raised": 173763.94,
+      "raised": 175420.73,
       "currency": "USD",
-      "percent": 87
+      "percent": 88
     },
     {
       "id": "retail:452493",
@@ -1765,11 +1765,11 @@
       "date": "2026-11-11",
       "startDate": "2026-11-11T16:00:00Z",
       "endDate": "2026-12-15T19:00:00Z",
-      "backers": 65,
+      "backers": 66,
       "goal": 1800,
-      "raised": 1240.85,
+      "raised": 1252.95,
       "currency": "EUR",
-      "percent": 69
+      "percent": 70
     },
     {
       "id": "retail:462941",
@@ -2032,9 +2032,9 @@
       "endDate": "2026-12-15T22:59:00Z",
       "backers": 27,
       "goal": 2500,
-      "raised": 3434.4,
+      "raised": 3498.6,
       "currency": "EUR",
-      "percent": 137
+      "percent": 140
     },
     {
       "id": "retail:462564",
