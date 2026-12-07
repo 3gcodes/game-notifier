@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:01:45.812Z",
+  "updatedAt": "2026-12-07T21:48:18.770Z",
   "windowDays": 30,
   "sources": {
     "retail": {
@@ -11,15 +11,15 @@
     },
     "gamefound": {
       "ok": true,
-      "count": 36,
-      "rawCount": 37,
-      "fetchedAt": "2026-12-06T17:01:45.812Z"
+      "count": 35,
+      "rawCount": 36,
+      "fetchedAt": "2026-12-07T21:48:18.770Z"
     },
     "kickstarter": {
       "ok": true,
       "count": 0,
       "rawCount": 0,
-      "fetchedAt": "2026-12-06T17:01:45.812Z"
+      "fetchedAt": "2026-12-07T21:48:18.770Z"
     }
   },
   "items": [
@@ -35,11 +35,11 @@
       "date": "2026-12-02",
       "startDate": "2026-12-02T18:00:00Z",
       "endDate": "2026-12-22T18:00:00Z",
-      "backers": 459,
+      "backers": 486,
       "goal": 18750,
-      "raised": 43853.23,
+      "raised": 46335.61,
       "currency": "EUR",
-      "percent": 234
+      "percent": 247
     },
     {
       "id": "gamefound:fenn-the-stray/krampus-and-the-stolen-bell",
@@ -71,11 +71,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T16:00:00Z",
       "endDate": "2026-12-20T16:00:00Z",
-      "backers": 68,
+      "backers": 70,
       "goal": 15000,
-      "raised": 6426.1,
+      "raised": 6605.91,
       "currency": "EUR",
-      "percent": 43
+      "percent": 44
     },
     {
       "id": "gamefound:yeast-games/all-cats-are-beautiful",
@@ -89,11 +89,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
       "endDate": "2026-12-20T20:00:00Z",
-      "backers": 73,
+      "backers": 78,
       "goal": 5000,
-      "raised": 2698.4,
+      "raised": 2864.4,
       "currency": "EUR",
-      "percent": 54
+      "percent": 57
     },
     {
       "id": "gamefound:tabletopupgrades/d100-npc-workbook--create-compelling-characters-with-ease",
@@ -143,11 +143,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
       "endDate": "2026-12-16T03:00:00Z",
-      "backers": 30,
+      "backers": 32,
       "goal": 1000,
-      "raised": 2056.6,
+      "raised": 2132.85,
       "currency": "EUR",
-      "percent": 206
+      "percent": 213
     },
     {
       "id": "gamefound:awaken-realms/scoundrels",
@@ -161,11 +161,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
       "endDate": "2026-12-22T19:00:00Z",
-      "backers": 4791,
+      "backers": 5096,
       "goal": 50000,
-      "raised": 1317275.57,
+      "raised": 1396191.27,
       "currency": "EUR",
-      "percent": 2635
+      "percent": 2792
     },
     {
       "id": "gamefound:saltandpepper/the-book-women",
@@ -179,11 +179,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T15:00:00Z",
       "endDate": "2027-01-07T15:00:00Z",
-      "backers": 1275,
+      "backers": 1350,
       "goal": 15000,
-      "raised": 75335.25,
+      "raised": 79968.21,
       "currency": "EUR",
-      "percent": 502
+      "percent": 533
     },
     {
       "id": "gamefound:teetotum-game-studios/the-caroling-challenge",
@@ -197,11 +197,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T15:00:00Z",
       "endDate": "2026-12-18T19:00:00Z",
-      "backers": 41,
+      "backers": 46,
       "goal": 300,
-      "raised": 1266.17,
+      "raised": 1448.97,
       "currency": "EUR",
-      "percent": 422
+      "percent": 483
     },
     {
       "id": "gamefound:sumerian-games/the-final-curse-of-dracula",
@@ -233,9 +233,9 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T16:00:00Z",
       "endDate": "2026-12-16T16:00:00Z",
-      "backers": 57,
+      "backers": 61,
       "goal": 0,
-      "raised": 13440.78,
+      "raised": 14904.73,
       "currency": "USD",
       "percent": null
     },
@@ -251,11 +251,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T16:00:00Z",
       "endDate": "2026-12-19T05:59:00Z",
-      "backers": 560,
+      "backers": 578,
       "goal": 43000,
-      "raised": 60349.64,
+      "raised": 62879.02,
       "currency": "USD",
-      "percent": 140
+      "percent": 146
     },
     {
       "id": "gamefound:e-raptor/new-dice-towers-2026",
@@ -269,11 +269,11 @@
       "date": "2026-11-30",
       "startDate": "2026-11-30T15:00:00Z",
       "endDate": "2026-12-14T17:00:00Z",
-      "backers": 90,
+      "backers": 94,
       "goal": 5000,
-      "raised": 16887.29,
+      "raised": 18278.74,
       "currency": "EUR",
-      "percent": 338
+      "percent": 366
     },
     {
       "id": "gamefound:artist3xd/WhoAmI",
@@ -682,11 +682,11 @@
       "date": "2026-11-24",
       "startDate": "2026-11-24T17:00:00Z",
       "endDate": "2026-12-11T20:00:00Z",
-      "backers": 942,
+      "backers": 963,
       "goal": 3000,
-      "raised": 66189.82,
+      "raised": 67577.22,
       "currency": "EUR",
-      "percent": 2206
+      "percent": 2253
     },
     {
       "id": "gamefound:happy-capy-games/generation-ship",
@@ -700,11 +700,11 @@
       "date": "2026-11-24",
       "startDate": "2026-11-24T16:00:00Z",
       "endDate": "2026-12-09T08:00:00Z",
-      "backers": 336,
+      "backers": 390,
       "goal": 7500,
-      "raised": 18212.24,
+      "raised": 21216.62,
       "currency": "USD",
-      "percent": 243
+      "percent": 283
     },
     {
       "id": "gamefound:aluzinov/low-orbit-online",
@@ -712,7 +712,7 @@
       "title": "Low Orbit Online",
       "subtitle": null,
       "publisher": "Andrei Luzinov",
-      "blurb": "Low Orbit is a real‑time, multiplayer 3D space simulation where players join one of two teams to compete for orbital dominance around Earth. You connect instantly (no downloads), see a living world of satellites and stations, and collaborate with your team to outmaneuver opponents, restore your stations, and push your side to victory.\n\nBuilt on modern web technology, Low Orbit runs in the browser with smooth 3D graphics, live updates over the network, and a friendly UI available in multiple languages.",
+      "blurb": "Low Orbit is a real‑time, multiplayer 3D space simulation where players pilot space shuttles to establish team dominance in space",
       "thumb": "https://imgcdn.gamefound.com/projectimage/projects/6372/bfc7923e-e2a3-4407-8853-56261d0c1e95.jpg",
       "url": "https://gamefound.com/projects/aluzinov/low-orbit-online",
       "date": "2026-11-24",
@@ -736,29 +736,11 @@
       "date": "2026-11-24",
       "startDate": "2026-11-24T14:00:00Z",
       "endDate": "2026-12-12T21:00:00Z",
-      "backers": 1618,
+      "backers": 1653,
       "goal": 20000,
-      "raised": 196033.26,
+      "raised": 200393.06,
       "currency": "EUR",
-      "percent": 980
-    },
-    {
-      "id": "gamefound:francois-gilles-ricard/Watergate-Public-Enemy",
-      "source": "gamefound",
-      "title": "Watergate & Public Enemy",
-      "subtitle": null,
-      "publisher": "Historius Games ",
-      "blurb": "Two games of Matthias Cramer from the same historical series for two players.\nMatthias Cramer's masterpiece “Watergate” in a new edition & his new masterpiece “Public Enemy''..",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13412/e2a89ebc-e0c0-4639-b9de-d325742576d0.jpg",
-      "url": "https://gamefound.com/projects/francois-gilles-ricard/watergate-public-enemy",
-      "date": "2026-11-24",
-      "startDate": "2026-11-24T15:00:00Z",
-      "endDate": "2026-12-15T17:00:00Z",
-      "backers": 161,
-      "goal": 15000,
-      "raised": 9649.85,
-      "currency": "EUR",
-      "percent": 64
+      "percent": 1002
     },
     {
       "id": "gamefound:davidzxgame/playland-stars",
@@ -1515,11 +1497,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T17:00:00Z",
       "endDate": "2026-12-08T17:00:00Z",
-      "backers": 996,
+      "backers": 1070,
       "goal": 30000,
-      "raised": 169944.67,
+      "raised": 183759.82,
       "currency": "EUR",
-      "percent": 566
+      "percent": 613
     },
     {
       "id": "gamefound:smart-flamingo/dice-valley",
@@ -1533,11 +1515,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T17:00:00Z",
       "endDate": "2026-12-07T22:59:00Z",
-      "backers": 881,
+      "backers": 1012,
       "goal": 5000,
-      "raised": 29181.07,
+      "raised": 34124.43,
       "currency": "EUR",
-      "percent": 584
+      "percent": 682
     },
     {
       "id": "gamefound:phalanx/dust-in-the-wind",
@@ -1546,16 +1528,16 @@
       "subtitle": null,
       "publisher": "PHALANX",
       "blurb": "Set in the 1870s American West, Dust in the Wind is a co-op adventure where drifters chase honor, fame, or gold while making moral choices that forge a legend, or lead to oblivion.",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/8199/694f737a-8e4f-42fb-832b-9ef866d9bd8e.png",
+      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/8199/d1a39f7d-1e7b-4c1f-9d32-e284d9f43292.png",
       "url": "https://gamefound.com/projects/phalanx/dust-in-the-wind",
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:30:00Z",
       "endDate": "2026-12-10T20:30:00Z",
-      "backers": 1069,
+      "backers": 1098,
       "goal": 30000,
-      "raised": 214935.11,
+      "raised": 220448,
       "currency": "EUR",
-      "percent": 716
+      "percent": 735
     },
     {
       "id": "gamefound:gabe-barrett/joe-klipfel-presents-solo-game-of-the-month",
@@ -1569,11 +1551,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:00:00Z",
       "endDate": "2026-12-19T05:00:00Z",
-      "backers": 2123,
+      "backers": 2178,
       "goal": 5000,
-      "raised": 137507.53,
+      "raised": 140622.45,
       "currency": "USD",
-      "percent": 2750
+      "percent": 2812
     },
     {
       "id": "gamefound:dear-euthyphro-studio/sunlits-eulogy",
@@ -1587,9 +1569,9 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:00:00Z",
       "endDate": "2026-12-17T13:00:00Z",
-      "backers": 365,
+      "backers": 366,
       "goal": 36000,
-      "raised": 26732.17,
+      "raised": 26811.9,
       "currency": "USD",
       "percent": 74
     },
@@ -1605,11 +1587,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:00:00Z",
       "endDate": "2026-12-10T22:00:00Z",
-      "backers": 1256,
+      "backers": 1277,
       "goal": 50000,
-      "raised": 209751.89,
+      "raised": 215519.72,
       "currency": "EUR",
-      "percent": 420
+      "percent": 431
     },
     {
       "id": "gamefound:longpack-games--toys/the-longpack-way---how-to-make-a-board-game",
@@ -1623,11 +1605,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T15:00:00Z",
       "endDate": "2026-12-18T15:00:00Z",
-      "backers": 235,
+      "backers": 237,
       "goal": 1000,
-      "raised": 7604.31,
+      "raised": 7616.79,
       "currency": "USD",
-      "percent": 760
+      "percent": 762
     },
     {
       "id": "gamefound:giza-games/biozero-tokyo",
@@ -1641,11 +1623,11 @@
       "date": "2026-11-16",
       "startDate": "2026-11-16T11:00:00Z",
       "endDate": "2026-12-08T11:00:00Z",
-      "backers": 186,
+      "backers": 206,
       "goal": 1000,
-      "raised": 6890.47,
+      "raised": 7551.57,
       "currency": "AUD",
-      "percent": 689
+      "percent": 755
     },
     {
       "id": "gamefound:nettopear/dnowhere",
@@ -1695,11 +1677,11 @@
       "date": "2026-11-12",
       "startDate": "2026-11-12T14:00:00Z",
       "endDate": "2026-12-12T15:00:00Z",
-      "backers": 1156,
+      "backers": 1223,
       "goal": 200000,
-      "raised": 175420.73,
+      "raised": 189262.55,
       "currency": "USD",
-      "percent": 88
+      "percent": 95
     },
     {
       "id": "retail:452493",
@@ -2032,9 +2014,9 @@
       "endDate": "2026-12-15T22:59:00Z",
       "backers": 27,
       "goal": 2500,
-      "raised": 3498.6,
+      "raised": 3570.6,
       "currency": "EUR",
-      "percent": 140
+      "percent": 143
     },
     {
       "id": "retail:462564",
