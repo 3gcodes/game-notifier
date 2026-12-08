@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:48:18.770Z",
+  "updatedAt": "2026-12-08T20:20:06.540Z",
   "windowDays": 30,
   "sources": {
     "retail": {
@@ -11,18 +11,36 @@
     },
     "gamefound": {
       "ok": true,
-      "count": 35,
-      "rawCount": 36,
-      "fetchedAt": "2026-12-07T21:48:18.770Z"
+      "count": 33,
+      "rawCount": 34,
+      "fetchedAt": "2026-12-08T20:20:06.540Z"
     },
     "kickstarter": {
       "ok": true,
       "count": 0,
       "rawCount": 0,
-      "fetchedAt": "2026-12-07T21:48:18.770Z"
+      "fetchedAt": "2026-12-08T20:20:06.540Z"
     }
   },
   "items": [
+    {
+      "id": "gamefound:meeple-pug/dark-blood-anathema",
+      "source": "gamefound",
+      "title": "Dark Blood: Anathema - Reprint and Expansion",
+      "subtitle": null,
+      "publisher": "Meeple Pug",
+      "blurb": "Dark Blood: Anathema introduces two new playable Cults, the Inquisition, a fifth player slot, new Madness mechanics, and the towering Wickerman miniature. Embrace corruption or cleanse the world!",
+      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13240/20a047e5-5cee-4de3-bdb5-46ae8839421f.jpg",
+      "url": "https://gamefound.com/projects/meeple-pug/dark-blood-anathema",
+      "date": "2026-12-08",
+      "startDate": "2026-12-08T16:00:00Z",
+      "endDate": "2026-12-23T20:00:00Z",
+      "backers": 610,
+      "goal": 10000,
+      "raised": 102375.97,
+      "currency": "EUR",
+      "percent": 1024
+    },
     {
       "id": "gamefound:masqueoca/crusade-and-revolution-definitive-edition",
       "source": "gamefound",
@@ -35,11 +53,11 @@
       "date": "2026-12-02",
       "startDate": "2026-12-02T18:00:00Z",
       "endDate": "2026-12-22T18:00:00Z",
-      "backers": 486,
+      "backers": 499,
       "goal": 18750,
-      "raised": 46335.61,
+      "raised": 47497.41,
       "currency": "EUR",
-      "percent": 247
+      "percent": 253
     },
     {
       "id": "gamefound:fenn-the-stray/krampus-and-the-stolen-bell",
@@ -71,9 +89,9 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T16:00:00Z",
       "endDate": "2026-12-20T16:00:00Z",
-      "backers": 70,
+      "backers": 69,
       "goal": 15000,
-      "raised": 6605.91,
+      "raised": 6533.91,
       "currency": "EUR",
       "percent": 44
     },
@@ -89,11 +107,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
       "endDate": "2026-12-20T20:00:00Z",
-      "backers": 78,
+      "backers": 80,
       "goal": 5000,
-      "raised": 2864.4,
+      "raised": 2906.4,
       "currency": "EUR",
-      "percent": 57
+      "percent": 58
     },
     {
       "id": "gamefound:tabletopupgrades/d100-npc-workbook--create-compelling-characters-with-ease",
@@ -143,11 +161,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
       "endDate": "2026-12-16T03:00:00Z",
-      "backers": 32,
+      "backers": 33,
       "goal": 1000,
-      "raised": 2132.85,
+      "raised": 2181.85,
       "currency": "EUR",
-      "percent": 213
+      "percent": 218
     },
     {
       "id": "gamefound:awaken-realms/scoundrels",
@@ -161,11 +179,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
       "endDate": "2026-12-22T19:00:00Z",
-      "backers": 5096,
+      "backers": 5305,
       "goal": 50000,
-      "raised": 1396191.27,
+      "raised": 1443821.11,
       "currency": "EUR",
-      "percent": 2792
+      "percent": 2888
     },
     {
       "id": "gamefound:saltandpepper/the-book-women",
@@ -179,11 +197,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T15:00:00Z",
       "endDate": "2027-01-07T15:00:00Z",
-      "backers": 1350,
+      "backers": 1416,
       "goal": 15000,
-      "raised": 79968.21,
+      "raised": 83995.73,
       "currency": "EUR",
-      "percent": 533
+      "percent": 560
     },
     {
       "id": "gamefound:teetotum-game-studios/the-caroling-challenge",
@@ -197,11 +215,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T15:00:00Z",
       "endDate": "2026-12-18T19:00:00Z",
-      "backers": 46,
+      "backers": 49,
       "goal": 300,
-      "raised": 1448.97,
+      "raised": 1506.82,
       "currency": "EUR",
-      "percent": 483
+      "percent": 502
     },
     {
       "id": "gamefound:sumerian-games/the-final-curse-of-dracula",
@@ -233,9 +251,9 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T16:00:00Z",
       "endDate": "2026-12-16T16:00:00Z",
-      "backers": 61,
+      "backers": 63,
       "goal": 0,
-      "raised": 14904.73,
+      "raised": 15047.73,
       "currency": "USD",
       "percent": null
     },
@@ -251,11 +269,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T16:00:00Z",
       "endDate": "2026-12-19T05:59:00Z",
-      "backers": 578,
+      "backers": 586,
       "goal": 43000,
-      "raised": 62879.02,
+      "raised": 63677.13,
       "currency": "USD",
-      "percent": 146
+      "percent": 148
     },
     {
       "id": "gamefound:e-raptor/new-dice-towers-2026",
@@ -269,11 +287,11 @@
       "date": "2026-11-30",
       "startDate": "2026-11-30T15:00:00Z",
       "endDate": "2026-12-14T17:00:00Z",
-      "backers": 94,
+      "backers": 104,
       "goal": 5000,
-      "raised": 18278.74,
+      "raised": 20414.29,
       "currency": "EUR",
-      "percent": 366
+      "percent": 408
     },
     {
       "id": "gamefound:artist3xd/WhoAmI",
@@ -682,11 +700,11 @@
       "date": "2026-11-24",
       "startDate": "2026-11-24T17:00:00Z",
       "endDate": "2026-12-11T20:00:00Z",
-      "backers": 963,
+      "backers": 987,
       "goal": 3000,
-      "raised": 67577.22,
+      "raised": 69479.27,
       "currency": "EUR",
-      "percent": 2253
+      "percent": 2316
     },
     {
       "id": "gamefound:happy-capy-games/generation-ship",
@@ -700,11 +718,11 @@
       "date": "2026-11-24",
       "startDate": "2026-11-24T16:00:00Z",
       "endDate": "2026-12-09T08:00:00Z",
-      "backers": 390,
+      "backers": 435,
       "goal": 7500,
-      "raised": 21216.62,
+      "raised": 23761.11,
       "currency": "USD",
-      "percent": 283
+      "percent": 317
     },
     {
       "id": "gamefound:aluzinov/low-orbit-online",
@@ -736,11 +754,11 @@
       "date": "2026-11-24",
       "startDate": "2026-11-24T14:00:00Z",
       "endDate": "2026-12-12T21:00:00Z",
-      "backers": 1653,
+      "backers": 1688,
       "goal": 20000,
-      "raised": 200393.06,
+      "raised": 205775.56,
       "currency": "EUR",
-      "percent": 1002
+      "percent": 1029
     },
     {
       "id": "gamefound:davidzxgame/playland-stars",
@@ -1375,11 +1393,11 @@
       "date": "2026-11-18",
       "startDate": "2026-11-18T16:00:00Z",
       "endDate": "2026-12-09T21:00:00Z",
-      "backers": 18,
+      "backers": 19,
       "goal": 300,
-      "raised": 482.76,
+      "raised": 504.76,
       "currency": "EUR",
-      "percent": 161
+      "percent": 168
     },
     {
       "id": "retail:437101",
@@ -1486,42 +1504,6 @@
       "date": "2026-11-18"
     },
     {
-      "id": "gamefound:ulisses-spiele/arkane-ermittlungen",
-      "source": "gamefound",
-      "title": "Das Schwarze Auge - Arkane Ermittlungen",
-      "subtitle": null,
-      "publisher": "Ulisses Spiele",
-      "blurb": "Geschätzter Leser, das Spiel zwischen den Verbrechern und Ermittlern Aventuriens hat begonnen! Lasst euch mit drei neuen DSA-Bänden und einzigartigen Krimispielen in die Welt der Verbrechen Aventuriens entführen.",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13447/e277447a-b605-416b-91a7-84de41e00626.png",
-      "url": "https://gamefound.com/projects/ulisses-spiele/arkane-ermittlungen",
-      "date": "2026-11-17",
-      "startDate": "2026-11-17T17:00:00Z",
-      "endDate": "2026-12-08T17:00:00Z",
-      "backers": 1070,
-      "goal": 30000,
-      "raised": 183759.82,
-      "currency": "EUR",
-      "percent": 613
-    },
-    {
-      "id": "gamefound:smart-flamingo/dice-valley",
-      "source": "gamefound",
-      "title": "DICE VALLEY",
-      "subtitle": null,
-      "publisher": "Smart Flamingo",
-      "blurb": "DICE VALLEY is a chess-like board game of two armies fighting a battle in the forest: The Long-Eared Kingdom and The Pack of Claws.\n\nYour units are large wooden dice bearing combat formation symbols. You constantly maneuver them to lure your opponent into a trap or exploit gaps in their defenses. Win the forest battle by eliminating all their dice or by reaching their side of the board.\n\nThe key to victory lies in leveraging the strengths of various combat formations and terrain features.",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13010/063be88c-bd9f-4c1a-823c-71b5fee84a65.jpg",
-      "url": "https://gamefound.com/projects/smart-flamingo/dice-valley",
-      "date": "2026-11-17",
-      "startDate": "2026-11-17T17:00:00Z",
-      "endDate": "2026-12-07T22:59:00Z",
-      "backers": 1012,
-      "goal": 5000,
-      "raised": 34124.43,
-      "currency": "EUR",
-      "percent": 682
-    },
-    {
       "id": "gamefound:phalanx/dust-in-the-wind",
       "source": "gamefound",
       "title": "Dust in the Wind",
@@ -1533,11 +1515,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:30:00Z",
       "endDate": "2026-12-10T20:30:00Z",
-      "backers": 1098,
+      "backers": 1126,
       "goal": 30000,
-      "raised": 220448,
+      "raised": 225698.15,
       "currency": "EUR",
-      "percent": 735
+      "percent": 752
     },
     {
       "id": "gamefound:gabe-barrett/joe-klipfel-presents-solo-game-of-the-month",
@@ -1551,11 +1533,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:00:00Z",
       "endDate": "2026-12-19T05:00:00Z",
-      "backers": 2178,
+      "backers": 2216,
       "goal": 5000,
-      "raised": 140622.45,
+      "raised": 142707.76,
       "currency": "USD",
-      "percent": 2812
+      "percent": 2854
     },
     {
       "id": "gamefound:dear-euthyphro-studio/sunlits-eulogy",
@@ -1569,11 +1551,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:00:00Z",
       "endDate": "2026-12-17T13:00:00Z",
-      "backers": 366,
+      "backers": 369,
       "goal": 36000,
-      "raised": 26811.9,
+      "raised": 27050.02,
       "currency": "USD",
-      "percent": 74
+      "percent": 75
     },
     {
       "id": "gamefound:LMS/thebreach-reprint-hellcoreexpansion",
@@ -1587,11 +1569,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:00:00Z",
       "endDate": "2026-12-10T22:00:00Z",
-      "backers": 1277,
+      "backers": 1303,
       "goal": 50000,
-      "raised": 215519.72,
+      "raised": 224407.11,
       "currency": "EUR",
-      "percent": 431
+      "percent": 449
     },
     {
       "id": "gamefound:longpack-games--toys/the-longpack-way---how-to-make-a-board-game",
@@ -1605,29 +1587,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T15:00:00Z",
       "endDate": "2026-12-18T15:00:00Z",
-      "backers": 237,
+      "backers": 262,
       "goal": 1000,
-      "raised": 7616.79,
+      "raised": 8327.23,
       "currency": "USD",
-      "percent": 762
-    },
-    {
-      "id": "gamefound:giza-games/biozero-tokyo",
-      "source": "gamefound",
-      "title": "Biozero: Tokyo",
-      "subtitle": null,
-      "publisher": "Giza Games",
-      "blurb": "In this survival Print-and-Play (PnP) game, you're trapped in zombie-infested Tokyo, scavenging for weapons, fighting off zombies, and find a way out before time runs out.",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13309/f071646b-02de-4495-b62e-0e14e2fbc568.jpg",
-      "url": "https://gamefound.com/projects/giza-games/biozero-tokyo",
-      "date": "2026-11-16",
-      "startDate": "2026-11-16T11:00:00Z",
-      "endDate": "2026-12-08T11:00:00Z",
-      "backers": 206,
-      "goal": 1000,
-      "raised": 7551.57,
-      "currency": "AUD",
-      "percent": 755
+      "percent": 833
     },
     {
       "id": "gamefound:nettopear/dnowhere",
@@ -1677,11 +1641,11 @@
       "date": "2026-11-12",
       "startDate": "2026-11-12T14:00:00Z",
       "endDate": "2026-12-12T15:00:00Z",
-      "backers": 1223,
+      "backers": 1269,
       "goal": 200000,
-      "raised": 189262.55,
+      "raised": 195164.95,
       "currency": "USD",
-      "percent": 95
+      "percent": 98
     },
     {
       "id": "retail:452493",
@@ -1747,9 +1711,9 @@
       "date": "2026-11-11",
       "startDate": "2026-11-11T16:00:00Z",
       "endDate": "2026-12-15T19:00:00Z",
-      "backers": 66,
+      "backers": 67,
       "goal": 1800,
-      "raised": 1252.95,
+      "raised": 1265.05,
       "currency": "EUR",
       "percent": 70
     },
