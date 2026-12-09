@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T20:20:06.540Z",
+  "updatedAt": "2026-12-09T23:23:44.340Z",
   "windowDays": 30,
   "sources": {
     "retail": {
@@ -11,18 +11,36 @@
     },
     "gamefound": {
       "ok": true,
-      "count": 33,
-      "rawCount": 34,
-      "fetchedAt": "2026-12-08T20:20:06.540Z"
+      "count": 31,
+      "rawCount": 32,
+      "fetchedAt": "2026-12-09T23:23:44.340Z"
     },
     "kickstarter": {
       "ok": true,
       "count": 0,
       "rawCount": 0,
-      "fetchedAt": "2026-12-08T20:20:06.540Z"
+      "fetchedAt": "2026-12-09T23:23:44.340Z"
     }
   },
   "items": [
+    {
+      "id": "gamefound:bgbureau/orchestra",
+      "source": "gamefound",
+      "title": "ORCHESTRA",
+      "subtitle": null,
+      "publisher": "Board Game Bureau",
+      "blurb": "Orchestra is a Brazilian board game by BG Bureau that mixes strategy, culture, and classical music. Players manage a Music Academy and compete to attract the largest audience to the Grand Theater. For 1-4 players.",
+      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/11770/f2092f8c-c75c-40f7-9c47-d4c4e961c3f3.png",
+      "url": "https://gamefound.com/projects/bgbureau/orchestra",
+      "date": "2026-12-09",
+      "startDate": "2026-12-09T14:00:00Z",
+      "endDate": "2026-12-31T02:59:00Z",
+      "backers": 78,
+      "goal": 100,
+      "raised": 8212.97,
+      "currency": "USD",
+      "percent": 8213
+    },
     {
       "id": "gamefound:meeple-pug/dark-blood-anathema",
       "source": "gamefound",
@@ -35,11 +53,11 @@
       "date": "2026-12-08",
       "startDate": "2026-12-08T16:00:00Z",
       "endDate": "2026-12-23T20:00:00Z",
-      "backers": 610,
+      "backers": 957,
       "goal": 10000,
-      "raised": 102375.97,
+      "raised": 162722.44,
       "currency": "EUR",
-      "percent": 1024
+      "percent": 1627
     },
     {
       "id": "gamefound:masqueoca/crusade-and-revolution-definitive-edition",
@@ -53,11 +71,11 @@
       "date": "2026-12-02",
       "startDate": "2026-12-02T18:00:00Z",
       "endDate": "2026-12-22T18:00:00Z",
-      "backers": 499,
+      "backers": 511,
       "goal": 18750,
-      "raised": 47497.41,
+      "raised": 48580.26,
       "currency": "EUR",
-      "percent": 253
+      "percent": 259
     },
     {
       "id": "gamefound:fenn-the-stray/krampus-and-the-stolen-bell",
@@ -78,24 +96,6 @@
       "percent": 185
     },
     {
-      "id": "gamefound:akuma-shielding/akuma-shielding-season-3",
-      "source": "gamefound",
-      "title": "Akuma Shielding Season 3",
-      "subtitle": null,
-      "publisher": "Akuma Shielding",
-      "blurb": "Las mejores fundas Premium para cartas del mercado están de vuelta! The best Premium Sleeves on the market are back!",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/12988/694746b2-1012-4e61-a15b-a02511d1df5f.jpg",
-      "url": "https://gamefound.com/projects/akuma-shielding/akuma-shielding-season-3",
-      "date": "2026-12-01",
-      "startDate": "2026-12-01T16:00:00Z",
-      "endDate": "2026-12-20T16:00:00Z",
-      "backers": 69,
-      "goal": 15000,
-      "raised": 6533.91,
-      "currency": "EUR",
-      "percent": 44
-    },
-    {
       "id": "gamefound:yeast-games/all-cats-are-beautiful",
       "source": "gamefound",
       "title": "All Cats are Beautiful",
@@ -107,11 +107,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
       "endDate": "2026-12-20T20:00:00Z",
-      "backers": 80,
+      "backers": 84,
       "goal": 5000,
-      "raised": 2906.4,
+      "raised": 3044.4,
       "currency": "EUR",
-      "percent": 58
+      "percent": 61
     },
     {
       "id": "gamefound:tabletopupgrades/d100-npc-workbook--create-compelling-characters-with-ease",
@@ -125,11 +125,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T00:00:00Z",
       "endDate": "2026-12-17T00:00:00Z",
-      "backers": 20,
+      "backers": 21,
       "goal": 40,
-      "raised": 245.48,
+      "raised": 262.14,
       "currency": "GBP",
-      "percent": 614
+      "percent": 655
     },
     {
       "id": "gamefound:besi/kingdoms-tcg--the-expansion",
@@ -143,11 +143,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T21:30:00Z",
       "endDate": "2027-01-01T03:29:00Z",
-      "backers": 6,
+      "backers": 7,
       "goal": 6000,
-      "raised": 2826.9,
+      "raised": 4116.9,
       "currency": "CAD",
-      "percent": 47
+      "percent": 69
     },
     {
       "id": "gamefound:yb-workshop/mortal-ground",
@@ -161,11 +161,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
       "endDate": "2026-12-16T03:00:00Z",
-      "backers": 33,
+      "backers": 35,
       "goal": 1000,
-      "raised": 2181.85,
+      "raised": 2250.85,
       "currency": "EUR",
-      "percent": 218
+      "percent": 225
     },
     {
       "id": "gamefound:awaken-realms/scoundrels",
@@ -179,11 +179,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
       "endDate": "2026-12-22T19:00:00Z",
-      "backers": 5305,
+      "backers": 5492,
       "goal": 50000,
-      "raised": 1443821.11,
+      "raised": 1497054.91,
       "currency": "EUR",
-      "percent": 2888
+      "percent": 2994
     },
     {
       "id": "gamefound:saltandpepper/the-book-women",
@@ -197,11 +197,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T15:00:00Z",
       "endDate": "2027-01-07T15:00:00Z",
-      "backers": 1416,
+      "backers": 1474,
       "goal": 15000,
-      "raised": 83995.73,
+      "raised": 87689.81,
       "currency": "EUR",
-      "percent": 560
+      "percent": 585
     },
     {
       "id": "gamefound:teetotum-game-studios/the-caroling-challenge",
@@ -215,11 +215,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T15:00:00Z",
       "endDate": "2026-12-18T19:00:00Z",
-      "backers": 49,
+      "backers": 50,
       "goal": 300,
-      "raised": 1506.82,
+      "raised": 1521.82,
       "currency": "EUR",
-      "percent": 502
+      "percent": 507
     },
     {
       "id": "gamefound:sumerian-games/the-final-curse-of-dracula",
@@ -233,9 +233,9 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T14:00:00Z",
       "endDate": "2027-01-14T00:00:00Z",
-      "backers": 20,
+      "backers": 21,
       "goal": 7000,
-      "raised": 625.6,
+      "raised": 651.6,
       "currency": "GBP",
       "percent": 9
     },
@@ -251,9 +251,9 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T16:00:00Z",
       "endDate": "2026-12-16T16:00:00Z",
-      "backers": 63,
+      "backers": 65,
       "goal": 0,
-      "raised": 15047.73,
+      "raised": 15512.33,
       "currency": "USD",
       "percent": null
     },
@@ -269,11 +269,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T16:00:00Z",
       "endDate": "2026-12-19T05:59:00Z",
-      "backers": 586,
+      "backers": 595,
       "goal": 43000,
-      "raised": 63677.13,
+      "raised": 64309.27,
       "currency": "USD",
-      "percent": 148
+      "percent": 150
     },
     {
       "id": "gamefound:e-raptor/new-dice-towers-2026",
@@ -287,11 +287,11 @@
       "date": "2026-11-30",
       "startDate": "2026-11-30T15:00:00Z",
       "endDate": "2026-12-14T17:00:00Z",
-      "backers": 104,
+      "backers": 108,
       "goal": 5000,
-      "raised": 20414.29,
+      "raised": 21046.66,
       "currency": "EUR",
-      "percent": 408
+      "percent": 421
     },
     {
       "id": "gamefound:artist3xd/WhoAmI",
@@ -700,29 +700,11 @@
       "date": "2026-11-24",
       "startDate": "2026-11-24T17:00:00Z",
       "endDate": "2026-12-11T20:00:00Z",
-      "backers": 987,
+      "backers": 1047,
       "goal": 3000,
-      "raised": 69479.27,
+      "raised": 73715.11,
       "currency": "EUR",
-      "percent": 2316
-    },
-    {
-      "id": "gamefound:happy-capy-games/generation-ship",
-      "source": "gamefound",
-      "title": "Generation Ship",
-      "subtitle": null,
-      "publisher": "Happy Capy Games",
-      "blurb": "BUILD A CIVILIZATION AS YOU TRAVEL BETWEEN THE STARS.\nA 500-year journey.\nGenerations of decisions.\nOne chance to reach a new world.\n\nA fast-paced, science-fiction game of supply management and card combos. Build and optimize your ship, develop new technologies, and outfly your opponents to reach the stars first. Includes the cooperative Generation Fleet expansion for free!",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/11422/dacfa653-f2ac-41a8-a97c-c7a629f6888e.png",
-      "url": "https://gamefound.com/projects/happy-capy-games/generation-ship",
-      "date": "2026-11-24",
-      "startDate": "2026-11-24T16:00:00Z",
-      "endDate": "2026-12-09T08:00:00Z",
-      "backers": 435,
-      "goal": 7500,
-      "raised": 23761.11,
-      "currency": "USD",
-      "percent": 317
+      "percent": 2457
     },
     {
       "id": "gamefound:aluzinov/low-orbit-online",
@@ -754,11 +736,11 @@
       "date": "2026-11-24",
       "startDate": "2026-11-24T14:00:00Z",
       "endDate": "2026-12-12T21:00:00Z",
-      "backers": 1688,
+      "backers": 1744,
       "goal": 20000,
-      "raised": 205775.56,
+      "raised": 212871.66,
       "currency": "EUR",
-      "percent": 1029
+      "percent": 1064
     },
     {
       "id": "gamefound:davidzxgame/playland-stars",
@@ -790,11 +772,11 @@
       "date": "2026-11-19",
       "startDate": "2026-11-19T16:00:00Z",
       "endDate": "2026-12-18T20:03:00Z",
-      "backers": 36,
+      "backers": 39,
       "goal": 3000,
-      "raised": 1337.6,
+      "raised": 1474.4,
       "currency": "EUR",
-      "percent": 45
+      "percent": 49
     },
     {
       "id": "retail:476086",
@@ -1382,24 +1364,6 @@
       "date": "2026-11-18"
     },
     {
-      "id": "gamefound:black-hand-publishing/the-moonwell-bell",
-      "source": "gamefound",
-      "title": "The Moonwell Bell – A Dark Fantasy Sandbox for Shadowdark RPG",
-      "subtitle": null,
-      "publisher": "Dark Hand Studio",
-      "blurb": "A dark fantasy sandbox for Shadowdark characters of levels 5–7.\nExplore Blackroot, descend into Moonwell Abbey, and race the rising water before the final toll.",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13029/47c74ac7-3717-4fed-9c9b-4494d4cb9d8b.png",
-      "url": "https://gamefound.com/projects/black-hand-publishing/the-moonwell-bell",
-      "date": "2026-11-18",
-      "startDate": "2026-11-18T16:00:00Z",
-      "endDate": "2026-12-09T21:00:00Z",
-      "backers": 19,
-      "goal": 300,
-      "raised": 504.76,
-      "currency": "EUR",
-      "percent": 168
-    },
-    {
       "id": "retail:437101",
       "source": "retail",
       "title": "The Royal Society of Archeology",
@@ -1515,11 +1479,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:30:00Z",
       "endDate": "2026-12-10T20:30:00Z",
-      "backers": 1126,
+      "backers": 1242,
       "goal": 30000,
-      "raised": 225698.15,
+      "raised": 250737.09,
       "currency": "EUR",
-      "percent": 752
+      "percent": 836
     },
     {
       "id": "gamefound:gabe-barrett/joe-klipfel-presents-solo-game-of-the-month",
@@ -1533,11 +1497,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:00:00Z",
       "endDate": "2026-12-19T05:00:00Z",
-      "backers": 2216,
+      "backers": 2265,
       "goal": 5000,
-      "raised": 142707.76,
+      "raised": 146208.85,
       "currency": "USD",
-      "percent": 2854
+      "percent": 2924
     },
     {
       "id": "gamefound:dear-euthyphro-studio/sunlits-eulogy",
@@ -1551,11 +1515,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:00:00Z",
       "endDate": "2026-12-17T13:00:00Z",
-      "backers": 369,
+      "backers": 383,
       "goal": 36000,
-      "raised": 27050.02,
+      "raised": 28085.88,
       "currency": "USD",
-      "percent": 75
+      "percent": 78
     },
     {
       "id": "gamefound:LMS/thebreach-reprint-hellcoreexpansion",
@@ -1569,11 +1533,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:00:00Z",
       "endDate": "2026-12-10T22:00:00Z",
-      "backers": 1303,
+      "backers": 1429,
       "goal": 50000,
-      "raised": 224407.11,
+      "raised": 252807.6,
       "currency": "EUR",
-      "percent": 449
+      "percent": 506
     },
     {
       "id": "gamefound:longpack-games--toys/the-longpack-way---how-to-make-a-board-game",
@@ -1587,11 +1551,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T15:00:00Z",
       "endDate": "2026-12-18T15:00:00Z",
-      "backers": 262,
+      "backers": 289,
       "goal": 1000,
-      "raised": 8327.23,
+      "raised": 9167.46,
       "currency": "USD",
-      "percent": 833
+      "percent": 917
     },
     {
       "id": "gamefound:nettopear/dnowhere",
@@ -1641,11 +1605,11 @@
       "date": "2026-11-12",
       "startDate": "2026-11-12T14:00:00Z",
       "endDate": "2026-12-12T15:00:00Z",
-      "backers": 1269,
+      "backers": 1387,
       "goal": 200000,
-      "raised": 195164.95,
+      "raised": 203403.7,
       "currency": "USD",
-      "percent": 98
+      "percent": 102
     },
     {
       "id": "retail:452493",
