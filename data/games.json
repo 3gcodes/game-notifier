@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T01:27:01.256Z",
+  "updatedAt": "2026-12-12T23:59:51.418Z",
   "windowDays": 30,
   "sources": {
     "retail": {
@@ -11,18 +11,36 @@
     },
     "gamefound": {
       "ok": true,
-      "count": 27,
-      "rawCount": 30,
-      "fetchedAt": "2026-12-12T01:27:01.256Z"
+      "count": 26,
+      "rawCount": 29,
+      "fetchedAt": "2026-12-12T23:59:51.418Z"
     },
     "kickstarter": {
       "ok": true,
       "count": 0,
       "rawCount": 0,
-      "fetchedAt": "2026-12-12T01:27:01.256Z"
+      "fetchedAt": "2026-12-12T23:59:51.418Z"
     }
   },
   "items": [
+    {
+      "id": "gamefound:bobrium/bobrium",
+      "source": "gamefound",
+      "title": "Bobrium",
+      "subtitle": null,
+      "publisher": "bobrium",
+      "blurb": "BOBRIUM is a fast-paced 1v1 PvP arena game where magical beavers battle using powerful spells, tactical abilities and skill-based combat in a pixelated 3D fantasy world.",
+      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13793/733b8c89-0d94-4686-819f-97523aa608f8.png",
+      "url": "https://gamefound.com/projects/bobrium/bobrium",
+      "date": "2026-12-12",
+      "startDate": "2026-12-12T06:09:00Z",
+      "endDate": "2027-01-15T06:14:00Z",
+      "backers": 0,
+      "goal": 2000,
+      "raised": 0,
+      "currency": "EUR",
+      "percent": 0
+    },
     {
       "id": "gamefound:brumble-games/UOC-dragonrealm",
       "source": "gamefound",
@@ -35,11 +53,11 @@
       "date": "2026-12-11",
       "startDate": "2026-12-11T16:00:00Z",
       "endDate": "2027-01-16T06:59:00Z",
-      "backers": 3,
+      "backers": 4,
       "goal": 2000,
-      "raised": 600,
+      "raised": 800,
       "currency": "CAD",
-      "percent": 30
+      "percent": 40
     },
     {
       "id": "gamefound:bgbureau/orchestra",
@@ -53,11 +71,11 @@
       "date": "2026-12-09",
       "startDate": "2026-12-09T14:00:00Z",
       "endDate": "2026-12-31T02:59:00Z",
-      "backers": 92,
+      "backers": 91,
       "goal": 100,
-      "raised": 9474.81,
+      "raised": 9330.81,
       "currency": "USD",
-      "percent": 9475
+      "percent": 9331
     },
     {
       "id": "gamefound:meeple-pug/dark-blood-anathema",
@@ -71,11 +89,11 @@
       "date": "2026-12-08",
       "startDate": "2026-12-08T16:00:00Z",
       "endDate": "2026-12-23T20:00:00Z",
-      "backers": 1099,
+      "backers": 1144,
       "goal": 10000,
-      "raised": 188392.51,
+      "raised": 197598.48,
       "currency": "EUR",
-      "percent": 1884
+      "percent": 1976
     },
     {
       "id": "gamefound:masqueoca/crusade-and-revolution-definitive-edition",
@@ -89,11 +107,11 @@
       "date": "2026-12-02",
       "startDate": "2026-12-02T18:00:00Z",
       "endDate": "2026-12-22T18:00:00Z",
-      "backers": 558,
+      "backers": 566,
       "goal": 18750,
-      "raised": 53755.16,
+      "raised": 54549.86,
       "currency": "EUR",
-      "percent": 287
+      "percent": 291
     },
     {
       "id": "gamefound:fenn-the-stray/krampus-and-the-stolen-bell",
@@ -125,11 +143,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
       "endDate": "2026-12-20T20:00:00Z",
-      "backers": 94,
+      "backers": 99,
       "goal": 5000,
-      "raised": 3290.4,
+      "raised": 3504.4,
       "currency": "EUR",
-      "percent": 66
+      "percent": 70
     },
     {
       "id": "gamefound:tabletopupgrades/d100-npc-workbook--create-compelling-characters-with-ease",
@@ -179,11 +197,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
       "endDate": "2026-12-16T03:00:00Z",
-      "backers": 38,
+      "backers": 39,
       "goal": 1000,
-      "raised": 2387.85,
+      "raised": 2412.85,
       "currency": "EUR",
-      "percent": 239
+      "percent": 241
     },
     {
       "id": "gamefound:awaken-realms/scoundrels",
@@ -197,11 +215,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
       "endDate": "2026-12-22T19:00:00Z",
-      "backers": 5712,
+      "backers": 5785,
       "goal": 50000,
-      "raised": 1559136.89,
+      "raised": 1577460.69,
       "currency": "EUR",
-      "percent": 3118
+      "percent": 3155
     },
     {
       "id": "gamefound:saltandpepper/the-book-women",
@@ -215,11 +233,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T15:00:00Z",
       "endDate": "2027-01-07T15:00:00Z",
-      "backers": 1593,
+      "backers": 1619,
       "goal": 15000,
-      "raised": 108484.64,
+      "raised": 110687.54,
       "currency": "EUR",
-      "percent": 723
+      "percent": 738
     },
     {
       "id": "gamefound:teetotum-game-studios/the-caroling-challenge",
@@ -233,11 +251,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T15:00:00Z",
       "endDate": "2026-12-18T19:00:00Z",
-      "backers": 54,
+      "backers": 55,
       "goal": 300,
-      "raised": 1635.82,
+      "raised": 1665.57,
       "currency": "EUR",
-      "percent": 545
+      "percent": 555
     },
     {
       "id": "gamefound:sumerian-games/the-final-curse-of-dracula",
@@ -269,9 +287,9 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T16:00:00Z",
       "endDate": "2026-12-16T16:00:00Z",
-      "backers": 70,
+      "backers": 71,
       "goal": 0,
-      "raised": 16354.18,
+      "raised": 16419.18,
       "currency": "USD",
       "percent": null
     },
@@ -287,11 +305,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T16:00:00Z",
       "endDate": "2026-12-19T05:59:00Z",
-      "backers": 620,
+      "backers": 636,
       "goal": 43000,
-      "raised": 66691.8,
+      "raised": 68765.61,
       "currency": "USD",
-      "percent": 155
+      "percent": 160
     },
     {
       "id": "gamefound:e-raptor/new-dice-towers-2026",
@@ -305,11 +323,11 @@
       "date": "2026-11-30",
       "startDate": "2026-11-30T15:00:00Z",
       "endDate": "2026-12-14T17:00:00Z",
-      "backers": 111,
+      "backers": 128,
       "goal": 5000,
-      "raised": 21742.46,
+      "raised": 24308.61,
       "currency": "EUR",
-      "percent": 435
+      "percent": 486
     },
     {
       "id": "gamefound:artist3xd/WhoAmI",
@@ -725,24 +743,6 @@
       "percent": 3
     },
     {
-      "id": "gamefound:marvin-hegen/mindbug-dinopunk",
-      "source": "gamefound",
-      "title": "Mindbug - Dinopunk",
-      "subtitle": null,
-      "publisher": "Nerdlab Games",
-      "blurb": "The evolution of dueling card games co-designed by Richard Garfield.",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/9874/96e7089a-b185-424c-91db-d284230a01c0.jpg",
-      "url": "https://gamefound.com/projects/marvin-hegen/mindbug-dinopunk",
-      "date": "2026-11-24",
-      "startDate": "2026-11-24T14:00:00Z",
-      "endDate": "2026-12-12T21:00:00Z",
-      "backers": 2044,
-      "goal": 20000,
-      "raised": 247061.96,
-      "currency": "EUR",
-      "percent": 1235
-    },
-    {
       "id": "gamefound:davidzxgame/playland-stars",
       "source": "gamefound",
       "title": "Playland entertainment",
@@ -772,11 +772,11 @@
       "date": "2026-11-19",
       "startDate": "2026-11-19T16:00:00Z",
       "endDate": "2026-12-18T20:03:00Z",
-      "backers": 41,
+      "backers": 42,
       "goal": 3000,
-      "raised": 2441.6,
+      "raised": 2466.8,
       "currency": "EUR",
-      "percent": 81
+      "percent": 82
     },
     {
       "id": "retail:476086",
@@ -1479,11 +1479,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:00:00Z",
       "endDate": "2026-12-19T05:00:00Z",
-      "backers": 2341,
+      "backers": 2381,
       "goal": 5000,
-      "raised": 151018.48,
+      "raised": 153701.25,
       "currency": "USD",
-      "percent": 3020
+      "percent": 3074
     },
     {
       "id": "gamefound:dear-euthyphro-studio/sunlits-eulogy",
@@ -1497,11 +1497,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:00:00Z",
       "endDate": "2026-12-17T13:00:00Z",
-      "backers": 401,
+      "backers": 411,
       "goal": 36000,
-      "raised": 29447.69,
+      "raised": 30155.83,
       "currency": "USD",
-      "percent": 82
+      "percent": 84
     },
     {
       "id": "gamefound:longpack-games--toys/the-longpack-way---how-to-make-a-board-game",
@@ -1515,11 +1515,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T15:00:00Z",
       "endDate": "2026-12-18T15:00:00Z",
-      "backers": 311,
+      "backers": 312,
       "goal": 1000,
-      "raised": 9825.92,
+      "raised": 9875.01,
       "currency": "USD",
-      "percent": 983
+      "percent": 988
     },
     {
       "id": "gamefound:nettopear/dnowhere",
@@ -1556,24 +1556,6 @@
       "raised": 25,
       "currency": "EUR",
       "percent": 1
-    },
-    {
-      "id": "gamefound:yellow-king/keyforge-online",
-      "source": "gamefound",
-      "title": "KeyForge Online",
-      "subtitle": null,
-      "publisher": "Yellow King",
-      "blurb": "Archons! Vaults await you in KeyForge Online, the digital unique deck game where no two decks are exactly alike.",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/11690/f49eade6-1cff-4878-9a5f-f6834b4fc21e.png",
-      "url": "https://gamefound.com/projects/yellow-king/keyforge-online",
-      "date": "2026-11-12",
-      "startDate": "2026-11-12T14:00:00Z",
-      "endDate": "2026-12-12T15:00:00Z",
-      "backers": 1601,
-      "goal": 200000,
-      "raised": 211042.58,
-      "currency": "USD",
-      "percent": 106
     },
     {
       "id": "retail:452493",
