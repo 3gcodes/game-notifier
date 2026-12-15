@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T23:43:42.621Z",
+  "updatedAt": "2026-12-15T04:58:56.289Z",
   "windowDays": 30,
   "sources": {
     "retail": {
@@ -11,15 +11,15 @@
     },
     "gamefound": {
       "ok": true,
-      "count": 26,
-      "rawCount": 29,
-      "fetchedAt": "2026-12-13T23:43:42.621Z"
+      "count": 25,
+      "rawCount": 28,
+      "fetchedAt": "2026-12-15T04:58:56.289Z"
     },
     "kickstarter": {
       "ok": true,
       "count": 0,
       "rawCount": 0,
-      "fetchedAt": "2026-12-13T23:43:42.621Z"
+      "fetchedAt": "2026-12-15T04:58:56.289Z"
     }
   },
   "items": [
@@ -71,11 +71,11 @@
       "date": "2026-12-09",
       "startDate": "2026-12-09T14:00:00Z",
       "endDate": "2026-12-31T02:59:00Z",
-      "backers": 93,
+      "backers": 95,
       "goal": 100,
-      "raised": 9522.73,
+      "raised": 9710.73,
       "currency": "USD",
-      "percent": 9523
+      "percent": 9711
     },
     {
       "id": "gamefound:meeple-pug/dark-blood-anathema",
@@ -89,11 +89,11 @@
       "date": "2026-12-08",
       "startDate": "2026-12-08T16:00:00Z",
       "endDate": "2026-12-23T20:00:00Z",
-      "backers": 1178,
+      "backers": 1214,
       "goal": 10000,
-      "raised": 204069.44,
+      "raised": 210960.13,
       "currency": "EUR",
-      "percent": 2041
+      "percent": 2110
     },
     {
       "id": "gamefound:masqueoca/crusade-and-revolution-definitive-edition",
@@ -107,11 +107,11 @@
       "date": "2026-12-02",
       "startDate": "2026-12-02T18:00:00Z",
       "endDate": "2026-12-22T18:00:00Z",
-      "backers": 584,
+      "backers": 595,
       "goal": 18750,
-      "raised": 56222.26,
+      "raised": 57322.31,
       "currency": "EUR",
-      "percent": 300
+      "percent": 306
     },
     {
       "id": "gamefound:fenn-the-stray/krampus-and-the-stolen-bell",
@@ -125,11 +125,11 @@
       "date": "2026-12-02",
       "startDate": "2026-12-02T17:00:00Z",
       "endDate": "2026-12-17T03:00:00Z",
-      "backers": 12,
+      "backers": 14,
       "goal": 200,
-      "raised": 370.65,
+      "raised": 394.65,
       "currency": "EUR",
-      "percent": 185
+      "percent": 197
     },
     {
       "id": "gamefound:yeast-games/all-cats-are-beautiful",
@@ -143,11 +143,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
       "endDate": "2026-12-20T20:00:00Z",
-      "backers": 102,
+      "backers": 106,
       "goal": 5000,
-      "raised": 3609.4,
+      "raised": 3743.4,
       "currency": "EUR",
-      "percent": 72
+      "percent": 75
     },
     {
       "id": "gamefound:tabletopupgrades/d100-npc-workbook--create-compelling-characters-with-ease",
@@ -197,11 +197,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
       "endDate": "2026-12-16T03:00:00Z",
-      "backers": 39,
+      "backers": 43,
       "goal": 1000,
-      "raised": 2412.85,
+      "raised": 2546.05,
       "currency": "EUR",
-      "percent": 241
+      "percent": 255
     },
     {
       "id": "gamefound:awaken-realms/scoundrels",
@@ -215,11 +215,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
       "endDate": "2026-12-22T19:00:00Z",
-      "backers": 5884,
+      "backers": 6012,
       "goal": 50000,
-      "raised": 1602864.88,
+      "raised": 1634002.82,
       "currency": "EUR",
-      "percent": 3206
+      "percent": 3268
     },
     {
       "id": "gamefound:saltandpepper/the-book-women",
@@ -233,11 +233,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T15:00:00Z",
       "endDate": "2027-01-07T15:00:00Z",
-      "backers": 1655,
+      "backers": 1681,
       "goal": 15000,
-      "raised": 114007.04,
+      "raised": 115704.67,
       "currency": "EUR",
-      "percent": 760
+      "percent": 771
     },
     {
       "id": "gamefound:teetotum-game-studios/the-caroling-challenge",
@@ -269,9 +269,9 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T14:00:00Z",
       "endDate": "2027-01-14T00:00:00Z",
-      "backers": 23,
+      "backers": 24,
       "goal": 7000,
-      "raised": 703.6,
+      "raised": 734.8,
       "currency": "GBP",
       "percent": 10
     },
@@ -287,9 +287,9 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T16:00:00Z",
       "endDate": "2026-12-16T16:00:00Z",
-      "backers": 72,
+      "backers": 81,
       "goal": 0,
-      "raised": 16728.18,
+      "raised": 18361.39,
       "currency": "USD",
       "percent": null
     },
@@ -305,29 +305,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T16:00:00Z",
       "endDate": "2026-12-19T05:59:00Z",
-      "backers": 648,
+      "backers": 677,
       "goal": 43000,
-      "raised": 70482.64,
+      "raised": 73664.84,
       "currency": "USD",
-      "percent": 164
-    },
-    {
-      "id": "gamefound:e-raptor/new-dice-towers-2026",
-      "source": "gamefound",
-      "title": "e-Raptor Unofficial Deluxe Boxes & UV-Printed Board Game Inserts Nemesis, & Lands of Evershade",
-      "subtitle": null,
-      "publisher": "e-Raptor",
-      "blurb": "Independent e-Raptor accessories compatible with Nemesis, Tainted Grail and Lands of Evershade. Deluxe boxes and dedicated inserts featuring original UV-printed artwork. Not licensed or approved by Awaken Realms.",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13351/c3d06eb2-7f4b-464d-a341-5cc0af08f896.jpg",
-      "url": "https://gamefound.com/projects/e-raptor/new-dice-towers-2026",
-      "date": "2026-11-30",
-      "startDate": "2026-11-30T15:00:00Z",
-      "endDate": "2026-12-14T17:00:00Z",
-      "backers": 148,
-      "goal": 5000,
-      "raised": 28685.53,
-      "currency": "EUR",
-      "percent": 574
+      "percent": 171
     },
     {
       "id": "gamefound:artist3xd/WhoAmI",
@@ -341,9 +323,9 @@
       "date": "2026-11-26",
       "startDate": "2026-11-26T13:00:00Z",
       "endDate": "2026-12-17T08:00:00Z",
-      "backers": 2,
+      "backers": 3,
       "goal": 10000,
-      "raised": 32.85,
+      "raised": 47.85,
       "currency": "EUR",
       "percent": 0
     },
@@ -772,11 +754,11 @@
       "date": "2026-11-19",
       "startDate": "2026-11-19T16:00:00Z",
       "endDate": "2026-12-18T20:03:00Z",
-      "backers": 44,
+      "backers": 45,
       "goal": 3000,
-      "raised": 2555.6,
+      "raised": 2481.2,
       "currency": "EUR",
-      "percent": 85
+      "percent": 83
     },
     {
       "id": "retail:476086",
@@ -1479,11 +1461,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:00:00Z",
       "endDate": "2026-12-19T05:00:00Z",
-      "backers": 2418,
+      "backers": 2498,
       "goal": 5000,
-      "raised": 156225.43,
+      "raised": 161280.26,
       "currency": "USD",
-      "percent": 3125
+      "percent": 3226
     },
     {
       "id": "gamefound:dear-euthyphro-studio/sunlits-eulogy",
@@ -1497,11 +1479,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:00:00Z",
       "endDate": "2026-12-17T13:00:00Z",
-      "backers": 419,
+      "backers": 435,
       "goal": 36000,
-      "raised": 30729.63,
+      "raised": 31953.99,
       "currency": "USD",
-      "percent": 85
+      "percent": 89
     },
     {
       "id": "gamefound:longpack-games--toys/the-longpack-way---how-to-make-a-board-game",
@@ -1515,11 +1497,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T15:00:00Z",
       "endDate": "2026-12-18T15:00:00Z",
-      "backers": 318,
+      "backers": 325,
       "goal": 1000,
-      "raised": 10202.94,
+      "raised": 10438.37,
       "currency": "USD",
-      "percent": 1020
+      "percent": 1044
     },
     {
       "id": "gamefound:nettopear/dnowhere",
