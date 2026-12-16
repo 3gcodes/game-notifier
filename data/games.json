@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T03:40:53.513Z",
+  "updatedAt": "2026-12-16T18:53:32.293Z",
   "windowDays": 30,
   "sources": {
     "retail": {
@@ -11,15 +11,15 @@
     },
     "gamefound": {
       "ok": true,
-      "count": 26,
-      "rawCount": 28,
-      "fetchedAt": "2026-12-16T03:40:53.513Z"
+      "count": 25,
+      "rawCount": 27,
+      "fetchedAt": "2026-12-16T18:53:32.293Z"
     },
     "kickstarter": {
       "ok": true,
       "count": 0,
       "rawCount": 0,
-      "fetchedAt": "2026-12-16T03:40:53.513Z"
+      "fetchedAt": "2026-12-16T18:53:32.293Z"
     }
   },
   "items": [
@@ -35,11 +35,11 @@
       "date": "2026-12-15",
       "startDate": "2026-12-15T12:00:00Z",
       "endDate": "2027-01-15T12:00:00Z",
-      "backers": 135,
+      "backers": 160,
       "goal": 3000,
-      "raised": 33309.4,
+      "raised": 39021.7,
       "currency": "USD",
-      "percent": 1110
+      "percent": 1301
     },
     {
       "id": "gamefound:barmik-games/the-barmik-challenge",
@@ -71,11 +71,11 @@
       "date": "2026-12-15",
       "startDate": "2026-12-15T11:15:00Z",
       "endDate": "2027-01-07T22:59:00Z",
-      "backers": 9,
+      "backers": 13,
       "goal": 3000,
-      "raised": 1205,
+      "raised": 1665,
       "currency": "EUR",
-      "percent": 40
+      "percent": 56
     },
     {
       "id": "gamefound:bobrium/bobrium",
@@ -125,11 +125,11 @@
       "date": "2026-12-09",
       "startDate": "2026-12-09T14:00:00Z",
       "endDate": "2026-12-31T02:59:00Z",
-      "backers": 94,
+      "backers": 95,
       "goal": 100,
-      "raised": 9513.53,
+      "raised": 9649.36,
       "currency": "USD",
-      "percent": 9514
+      "percent": 9649
     },
     {
       "id": "gamefound:meeple-pug/dark-blood-anathema",
@@ -143,11 +143,11 @@
       "date": "2026-12-08",
       "startDate": "2026-12-08T16:00:00Z",
       "endDate": "2026-12-23T20:00:00Z",
-      "backers": 1234,
+      "backers": 1251,
       "goal": 10000,
-      "raised": 213803.96,
+      "raised": 216986.52,
       "currency": "EUR",
-      "percent": 2138
+      "percent": 2170
     },
     {
       "id": "gamefound:masqueoca/crusade-and-revolution-definitive-edition",
@@ -161,11 +161,11 @@
       "date": "2026-12-02",
       "startDate": "2026-12-02T18:00:00Z",
       "endDate": "2026-12-22T18:00:00Z",
-      "backers": 609,
+      "backers": 613,
       "goal": 18750,
-      "raised": 58709.86,
+      "raised": 59133.46,
       "currency": "EUR",
-      "percent": 313
+      "percent": 315
     },
     {
       "id": "gamefound:fenn-the-stray/krampus-and-the-stolen-bell",
@@ -197,11 +197,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
       "endDate": "2026-12-20T20:00:00Z",
-      "backers": 112,
+      "backers": 121,
       "goal": 5000,
-      "raised": 3937.4,
+      "raised": 4279.4,
       "currency": "EUR",
-      "percent": 79
+      "percent": 86
     },
     {
       "id": "gamefound:tabletopupgrades/d100-npc-workbook--create-compelling-characters-with-ease",
@@ -215,11 +215,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T00:00:00Z",
       "endDate": "2026-12-17T00:00:00Z",
-      "backers": 25,
+      "backers": 24,
       "goal": 40,
-      "raised": 312.12,
+      "raised": 300.12,
       "currency": "GBP",
-      "percent": 780
+      "percent": 750
     },
     {
       "id": "gamefound:besi/kingdoms-tcg--the-expansion",
@@ -251,11 +251,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
       "endDate": "2026-12-22T19:00:00Z",
-      "backers": 6155,
+      "backers": 6229,
       "goal": 50000,
-      "raised": 1720688.41,
+      "raised": 1760717.71,
       "currency": "EUR",
-      "percent": 3441
+      "percent": 3521
     },
     {
       "id": "gamefound:saltandpepper/the-book-women",
@@ -269,11 +269,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T15:00:00Z",
       "endDate": "2027-01-07T15:00:00Z",
-      "backers": 1709,
+      "backers": 1729,
       "goal": 15000,
-      "raised": 118082.87,
+      "raised": 119722.73,
       "currency": "EUR",
-      "percent": 787
+      "percent": 798
     },
     {
       "id": "gamefound:teetotum-game-studios/the-caroling-challenge",
@@ -287,11 +287,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T15:00:00Z",
       "endDate": "2026-12-18T19:00:00Z",
-      "backers": 62,
+      "backers": 63,
       "goal": 300,
-      "raised": 1893.37,
+      "raised": 1923.37,
       "currency": "EUR",
-      "percent": 631
+      "percent": 641
     },
     {
       "id": "gamefound:sumerian-games/the-final-curse-of-dracula",
@@ -305,29 +305,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T14:00:00Z",
       "endDate": "2027-01-14T00:00:00Z",
-      "backers": 24,
+      "backers": 26,
       "goal": 7000,
-      "raised": 734.8,
+      "raised": 795.04,
       "currency": "GBP",
-      "percent": 10
-    },
-    {
-      "id": "gamefound:buer-games/the-narrowing-coast",
-      "source": "gamefound",
-      "title": "The Narrowing Coast: A CARNIVORE 2 Player Starter Set",
-      "subtitle": null,
-      "publisher": "Buer Games",
-      "blurb": "Two predators. One herd. Not enough meat for both. The two-player starter set for CARNIVORE, the dinosaur skirmish game.",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13658/dedd76f5-f098-493f-9628-ca90ed3f634e.png",
-      "url": "https://gamefound.com/projects/buer-games/the-narrowing-coast",
-      "date": "2026-12-01",
-      "startDate": "2026-12-01T16:00:00Z",
-      "endDate": "2026-12-16T16:00:00Z",
-      "backers": 89,
-      "goal": 0,
-      "raised": 20476.39,
-      "currency": "USD",
-      "percent": null
+      "percent": 11
     },
     {
       "id": "gamefound:skykingdomgames/the-waste-of-parts-siren-signals",
@@ -341,11 +323,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T16:00:00Z",
       "endDate": "2026-12-19T05:59:00Z",
-      "backers": 690,
+      "backers": 704,
       "goal": 43000,
-      "raised": 75060.72,
+      "raised": 75867.84,
       "currency": "USD",
-      "percent": 175
+      "percent": 176
     },
     {
       "id": "gamefound:artist3xd/WhoAmI",
@@ -790,11 +772,11 @@
       "date": "2026-11-19",
       "startDate": "2026-11-19T16:00:00Z",
       "endDate": "2026-12-18T20:03:00Z",
-      "backers": 49,
+      "backers": 51,
       "goal": 3000,
-      "raised": 2692.4,
+      "raised": 2804,
       "currency": "EUR",
-      "percent": 90
+      "percent": 93
     },
     {
       "id": "retail:476086",
@@ -1497,11 +1479,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:00:00Z",
       "endDate": "2026-12-19T05:00:00Z",
-      "backers": 2591,
+      "backers": 2637,
       "goal": 5000,
-      "raised": 166887.21,
+      "raised": 169710.21,
       "currency": "USD",
-      "percent": 3338
+      "percent": 3394
     },
     {
       "id": "gamefound:dear-euthyphro-studio/sunlits-eulogy",
@@ -1515,11 +1497,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:00:00Z",
       "endDate": "2026-12-17T13:00:00Z",
-      "backers": 462,
+      "backers": 570,
       "goal": 36000,
-      "raised": 33997.2,
+      "raised": 42258.44,
       "currency": "USD",
-      "percent": 94
+      "percent": 117
     },
     {
       "id": "gamefound:longpack-games--toys/the-longpack-way---how-to-make-a-board-game",
@@ -1533,11 +1515,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T15:00:00Z",
       "endDate": "2026-12-18T15:00:00Z",
-      "backers": 333,
+      "backers": 345,
       "goal": 1000,
-      "raised": 10626.29,
+      "raised": 10944.17,
       "currency": "USD",
-      "percent": 1063
+      "percent": 1094
     },
     {
       "id": "gamefound:nettopear/dnowhere",
