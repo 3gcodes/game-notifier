@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T04:58:56.289Z",
+  "updatedAt": "2026-12-16T03:40:53.513Z",
   "windowDays": 30,
   "sources": {
     "retail": {
@@ -11,18 +11,72 @@
     },
     "gamefound": {
       "ok": true,
-      "count": 25,
+      "count": 26,
       "rawCount": 28,
-      "fetchedAt": "2026-12-15T04:58:56.289Z"
+      "fetchedAt": "2026-12-16T03:40:53.513Z"
     },
     "kickstarter": {
       "ok": true,
       "count": 0,
       "rawCount": 0,
-      "fetchedAt": "2026-12-15T04:58:56.289Z"
+      "fetchedAt": "2026-12-16T03:40:53.513Z"
     }
   },
   "items": [
+    {
+      "id": "gamefound:queti-tectonics/emberobsidian-protocol-new-faction-guardian-of-freedom",
+      "source": "gamefound",
+      "title": "Ember: Obsidian Protocol-The Third Faction: Guardians of Freedom!",
+      "subtitle": null,
+      "publisher": "Queti Tectonics",
+      "blurb": "Command a squad of customizable mechs in EMBER: Obsidian Protocol, a tactical miniatures game for two players. This campaign introduces the Guardians of Freedom, a new faction with its own mechs and loadouts.",
+      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/11697/7b015967-ced3-47cf-8a36-dd6e47381503.png",
+      "url": "https://gamefound.com/projects/queti-tectonics/emberobsidian-protocol-new-faction-guardian-of-freedom",
+      "date": "2026-12-15",
+      "startDate": "2026-12-15T12:00:00Z",
+      "endDate": "2027-01-15T12:00:00Z",
+      "backers": 135,
+      "goal": 3000,
+      "raised": 33309.4,
+      "currency": "USD",
+      "percent": 1110
+    },
+    {
+      "id": "gamefound:barmik-games/the-barmik-challenge",
+      "source": "gamefound",
+      "title": "The Barmik Challenge",
+      "subtitle": null,
+      "publisher": "Barmik Games",
+      "blurb": "A competitive fantasy board game for 2–10 players. Choose your route, take on challenges in the app, and race to unlock the gates of Barmik’s castle.",
+      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13221/90f6b492-d7df-4052-b0ff-14c82e4ec10e.png",
+      "url": "https://gamefound.com/projects/barmik-games/the-barmik-challenge",
+      "date": "2026-12-15",
+      "startDate": "2026-12-15T16:00:00Z",
+      "endDate": "2027-01-29T16:00:00Z",
+      "backers": 9,
+      "goal": 12000,
+      "raised": 383.37,
+      "currency": "EUR",
+      "percent": 3
+    },
+    {
+      "id": "gamefound:akumastudio/tiny-dungeon-ed-10-aniversario",
+      "source": "gamefound",
+      "title": "TINY DUNGEON ED. 10º ANIVERSARIO",
+      "subtitle": null,
+      "publisher": "Akuma Studio",
+      "blurb": "En Akuma Studio y en Gallant Knight Games estamos de celebración. 10 años trayendo juegos a vuestras mesas y ¡qué mejor manera de celebrarlo que con una edición especial de Tiny Dungeon adecuada a las reglas actuales!",
+      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13775/ec860476-ac8b-41e3-a2fb-8c58c81c12d1.jpg",
+      "url": "https://gamefound.com/projects/akumastudio/tiny-dungeon-ed-10-aniversario",
+      "date": "2026-12-15",
+      "startDate": "2026-12-15T11:15:00Z",
+      "endDate": "2027-01-07T22:59:00Z",
+      "backers": 9,
+      "goal": 3000,
+      "raised": 1205,
+      "currency": "EUR",
+      "percent": 40
+    },
     {
       "id": "gamefound:bobrium/bobrium",
       "source": "gamefound",
@@ -71,11 +125,11 @@
       "date": "2026-12-09",
       "startDate": "2026-12-09T14:00:00Z",
       "endDate": "2026-12-31T02:59:00Z",
-      "backers": 95,
+      "backers": 94,
       "goal": 100,
-      "raised": 9710.73,
+      "raised": 9513.53,
       "currency": "USD",
-      "percent": 9711
+      "percent": 9514
     },
     {
       "id": "gamefound:meeple-pug/dark-blood-anathema",
@@ -89,11 +143,11 @@
       "date": "2026-12-08",
       "startDate": "2026-12-08T16:00:00Z",
       "endDate": "2026-12-23T20:00:00Z",
-      "backers": 1214,
+      "backers": 1234,
       "goal": 10000,
-      "raised": 210960.13,
+      "raised": 213803.96,
       "currency": "EUR",
-      "percent": 2110
+      "percent": 2138
     },
     {
       "id": "gamefound:masqueoca/crusade-and-revolution-definitive-edition",
@@ -107,11 +161,11 @@
       "date": "2026-12-02",
       "startDate": "2026-12-02T18:00:00Z",
       "endDate": "2026-12-22T18:00:00Z",
-      "backers": 595,
+      "backers": 609,
       "goal": 18750,
-      "raised": 57322.31,
+      "raised": 58709.86,
       "currency": "EUR",
-      "percent": 306
+      "percent": 313
     },
     {
       "id": "gamefound:fenn-the-stray/krampus-and-the-stolen-bell",
@@ -125,11 +179,11 @@
       "date": "2026-12-02",
       "startDate": "2026-12-02T17:00:00Z",
       "endDate": "2026-12-17T03:00:00Z",
-      "backers": 14,
+      "backers": 16,
       "goal": 200,
-      "raised": 394.65,
+      "raised": 412.65,
       "currency": "EUR",
-      "percent": 197
+      "percent": 206
     },
     {
       "id": "gamefound:yeast-games/all-cats-are-beautiful",
@@ -143,11 +197,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
       "endDate": "2026-12-20T20:00:00Z",
-      "backers": 106,
+      "backers": 112,
       "goal": 5000,
-      "raised": 3743.4,
+      "raised": 3937.4,
       "currency": "EUR",
-      "percent": 75
+      "percent": 79
     },
     {
       "id": "gamefound:tabletopupgrades/d100-npc-workbook--create-compelling-characters-with-ease",
@@ -161,11 +215,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T00:00:00Z",
       "endDate": "2026-12-17T00:00:00Z",
-      "backers": 23,
+      "backers": 25,
       "goal": 40,
-      "raised": 290.14,
+      "raised": 312.12,
       "currency": "GBP",
-      "percent": 725
+      "percent": 780
     },
     {
       "id": "gamefound:besi/kingdoms-tcg--the-expansion",
@@ -186,24 +240,6 @@
       "percent": 69
     },
     {
-      "id": "gamefound:yb-workshop/mortal-ground",
-      "source": "gamefound",
-      "title": "Mortal Ground: A Survival-Horror TTRPG",
-      "subtitle": null,
-      "publisher": "YB Workshop",
-      "blurb": "A brutal survival-horror TTRPG. Face terrifying creatures, contamination, and lasting injuries in a hostile world. Choose what is worth the risk and when to retreat. Danger can be understood, but never made safe.",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13525/bf3123b1-44e1-44ca-9171-e911f95648ea.png",
-      "url": "https://gamefound.com/projects/yb-workshop/mortal-ground",
-      "date": "2026-12-01",
-      "startDate": "2026-12-01T17:00:00Z",
-      "endDate": "2026-12-16T03:00:00Z",
-      "backers": 43,
-      "goal": 1000,
-      "raised": 2546.05,
-      "currency": "EUR",
-      "percent": 255
-    },
-    {
       "id": "gamefound:awaken-realms/scoundrels",
       "source": "gamefound",
       "title": "Scoundrels",
@@ -215,11 +251,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
       "endDate": "2026-12-22T19:00:00Z",
-      "backers": 6012,
+      "backers": 6155,
       "goal": 50000,
-      "raised": 1634002.82,
+      "raised": 1720688.41,
       "currency": "EUR",
-      "percent": 3268
+      "percent": 3441
     },
     {
       "id": "gamefound:saltandpepper/the-book-women",
@@ -233,11 +269,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T15:00:00Z",
       "endDate": "2027-01-07T15:00:00Z",
-      "backers": 1681,
+      "backers": 1709,
       "goal": 15000,
-      "raised": 115704.67,
+      "raised": 118082.87,
       "currency": "EUR",
-      "percent": 771
+      "percent": 787
     },
     {
       "id": "gamefound:teetotum-game-studios/the-caroling-challenge",
@@ -251,11 +287,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T15:00:00Z",
       "endDate": "2026-12-18T19:00:00Z",
-      "backers": 57,
+      "backers": 62,
       "goal": 300,
-      "raised": 1729.57,
+      "raised": 1893.37,
       "currency": "EUR",
-      "percent": 577
+      "percent": 631
     },
     {
       "id": "gamefound:sumerian-games/the-final-curse-of-dracula",
@@ -287,9 +323,9 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T16:00:00Z",
       "endDate": "2026-12-16T16:00:00Z",
-      "backers": 81,
+      "backers": 89,
       "goal": 0,
-      "raised": 18361.39,
+      "raised": 20476.39,
       "currency": "USD",
       "percent": null
     },
@@ -305,11 +341,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T16:00:00Z",
       "endDate": "2026-12-19T05:59:00Z",
-      "backers": 677,
+      "backers": 690,
       "goal": 43000,
-      "raised": 73664.84,
+      "raised": 75060.72,
       "currency": "USD",
-      "percent": 171
+      "percent": 175
     },
     {
       "id": "gamefound:artist3xd/WhoAmI",
@@ -754,11 +790,11 @@
       "date": "2026-11-19",
       "startDate": "2026-11-19T16:00:00Z",
       "endDate": "2026-12-18T20:03:00Z",
-      "backers": 45,
+      "backers": 49,
       "goal": 3000,
-      "raised": 2481.2,
+      "raised": 2692.4,
       "currency": "EUR",
-      "percent": 83
+      "percent": 90
     },
     {
       "id": "retail:476086",
@@ -1461,11 +1497,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:00:00Z",
       "endDate": "2026-12-19T05:00:00Z",
-      "backers": 2498,
+      "backers": 2591,
       "goal": 5000,
-      "raised": 161280.26,
+      "raised": 166887.21,
       "currency": "USD",
-      "percent": 3226
+      "percent": 3338
     },
     {
       "id": "gamefound:dear-euthyphro-studio/sunlits-eulogy",
@@ -1479,11 +1515,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T16:00:00Z",
       "endDate": "2026-12-17T13:00:00Z",
-      "backers": 435,
+      "backers": 462,
       "goal": 36000,
-      "raised": 31953.99,
+      "raised": 33997.2,
       "currency": "USD",
-      "percent": 89
+      "percent": 94
     },
     {
       "id": "gamefound:longpack-games--toys/the-longpack-way---how-to-make-a-board-game",
@@ -1497,11 +1533,11 @@
       "date": "2026-11-17",
       "startDate": "2026-11-17T15:00:00Z",
       "endDate": "2026-12-18T15:00:00Z",
-      "backers": 325,
+      "backers": 333,
       "goal": 1000,
-      "raised": 10438.37,
+      "raised": 10626.29,
       "currency": "USD",
-      "percent": 1044
+      "percent": 1063
     },
     {
       "id": "gamefound:nettopear/dnowhere",
@@ -1520,24 +1556,6 @@
       "raised": 10998.42,
       "currency": "EUR",
       "percent": 44
-    },
-    {
-      "id": "gamefound:maxlock/gunner",
-      "source": "gamefound",
-      "title": "Gunner",
-      "subtitle": null,
-      "publisher": "Maxlock",
-      "blurb": "GUNNER is an ambitious indie sci-fi action game combining classic run-and-gun combat with atmospheric environments, intense boss battles, and a cinematic first-person experience.",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13417/71ec18eb-1547-406e-a201-f0c890e02860.png",
-      "url": "https://gamefound.com/projects/maxlock/gunner",
-      "date": "2026-11-15",
-      "startDate": "2026-11-15T23:00:00Z",
-      "endDate": "2027-01-14T23:00:00Z",
-      "backers": 1,
-      "goal": 2500,
-      "raised": 25,
-      "currency": "EUR",
-      "percent": 1
     },
     {
       "id": "retail:452493",
