@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T15:01:32.907Z",
+  "updatedAt": "2026-12-18T14:57:17.660Z",
   "windowDays": 30,
   "sources": {
     "retail": {
@@ -12,17 +12,35 @@
     "gamefound": {
       "ok": true,
       "count": 19,
-      "rawCount": 22,
-      "fetchedAt": "2026-12-17T15:01:32.907Z"
+      "rawCount": 23,
+      "fetchedAt": "2026-12-18T14:57:17.660Z"
     },
     "kickstarter": {
       "ok": true,
       "count": 0,
       "rawCount": 0,
-      "fetchedAt": "2026-12-17T15:01:32.907Z"
+      "fetchedAt": "2026-12-18T14:57:17.660Z"
     }
   },
   "items": [
+    {
+      "id": "gamefound:steinbock-brettspiele/Era-of-Pioneers",
+      "source": "gamefound",
+      "title": "Era of Pioneers",
+      "subtitle": null,
+      "publisher": "Steinbock-Brettspiele",
+      "blurb": "Simple rules, tactical depth and tons of replayability! Love engine-building, tableau-building and asymmetric gameplay? Come to the island and discover a fresh take on worker placement!",
+      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/4604/36998093-e341-446b-a58f-fd1fee2360fc.png",
+      "url": "https://gamefound.com/projects/steinbock-brettspiele/era-of-pioneers",
+      "date": "2026-12-17",
+      "startDate": "2026-12-17T16:00:00Z",
+      "endDate": "2027-01-20T19:00:00Z",
+      "backers": 218,
+      "goal": 5000,
+      "raised": 19354.23,
+      "currency": "EUR",
+      "percent": 387
+    },
     {
       "id": "gamefound:queti-tectonics/emberobsidian-protocol-new-faction-guardian-of-freedom",
       "source": "gamefound",
@@ -35,11 +53,11 @@
       "date": "2026-12-15",
       "startDate": "2026-12-15T12:00:00Z",
       "endDate": "2027-01-15T12:00:00Z",
-      "backers": 173,
+      "backers": 197,
       "goal": 3000,
-      "raised": 41799.2,
+      "raised": 47364.8,
       "currency": "USD",
-      "percent": 1393
+      "percent": 1579
     },
     {
       "id": "gamefound:barmik-games/the-barmik-challenge",
@@ -47,17 +65,17 @@
       "title": "The Barmik Challenge",
       "subtitle": null,
       "publisher": "Barmik Games",
-      "blurb": "A competitive fantasy board game for 2–10 players. Choose your route, take on challenges in the app, and race to unlock the gates of Barmik’s castle.",
+      "blurb": "A race to the castle for 2–10 players. Discover secret passages, overcome challenges and ruin your rivals' plans. You're not even safe when it's someone else's turn.",
       "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13221/90f6b492-d7df-4052-b0ff-14c82e4ec10e.png",
       "url": "https://gamefound.com/projects/barmik-games/the-barmik-challenge",
       "date": "2026-12-15",
       "startDate": "2026-12-15T16:00:00Z",
       "endDate": "2027-01-29T16:00:00Z",
-      "backers": 11,
+      "backers": 13,
       "goal": 12000,
-      "raised": 473.78,
+      "raised": 559.19,
       "currency": "EUR",
-      "percent": 4
+      "percent": 5
     },
     {
       "id": "gamefound:akumastudio/tiny-dungeon-ed-10-aniversario",
@@ -71,11 +89,11 @@
       "date": "2026-12-15",
       "startDate": "2026-12-15T11:15:00Z",
       "endDate": "2027-01-07T22:59:00Z",
-      "backers": 14,
+      "backers": 17,
       "goal": 3000,
-      "raised": 1785,
+      "raised": 2210,
       "currency": "EUR",
-      "percent": 60
+      "percent": 74
     },
     {
       "id": "gamefound:bobrium/bobrium",
@@ -125,11 +143,11 @@
       "date": "2026-12-09",
       "startDate": "2026-12-09T14:00:00Z",
       "endDate": "2026-12-31T02:59:00Z",
-      "backers": 98,
+      "backers": 100,
       "goal": 100,
-      "raised": 10072.11,
+      "raised": 10251.31,
       "currency": "USD",
-      "percent": 10072
+      "percent": 10251
     },
     {
       "id": "gamefound:meeple-pug/dark-blood-anathema",
@@ -143,11 +161,11 @@
       "date": "2026-12-08",
       "startDate": "2026-12-08T16:00:00Z",
       "endDate": "2026-12-23T20:00:00Z",
-      "backers": 1278,
+      "backers": 1309,
       "goal": 10000,
-      "raised": 222242.23,
+      "raised": 228182.89,
       "currency": "EUR",
-      "percent": 2222
+      "percent": 2282
     },
     {
       "id": "gamefound:masqueoca/crusade-and-revolution-definitive-edition",
@@ -161,11 +179,11 @@
       "date": "2026-12-02",
       "startDate": "2026-12-02T18:00:00Z",
       "endDate": "2026-12-22T18:00:00Z",
-      "backers": 642,
+      "backers": 652,
       "goal": 18750,
-      "raised": 61931.46,
+      "raised": 62942.64,
       "currency": "EUR",
-      "percent": 330
+      "percent": 336
     },
     {
       "id": "gamefound:yeast-games/all-cats-are-beautiful",
@@ -179,11 +197,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
       "endDate": "2026-12-20T20:00:00Z",
-      "backers": 127,
+      "backers": 134,
       "goal": 5000,
-      "raised": 4453.4,
+      "raised": 4753.4,
       "currency": "EUR",
-      "percent": 89
+      "percent": 95
     },
     {
       "id": "gamefound:besi/kingdoms-tcg--the-expansion",
@@ -215,11 +233,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
       "endDate": "2026-12-22T19:00:00Z",
-      "backers": 6319,
+      "backers": 6470,
       "goal": 50000,
-      "raised": 1796788.48,
+      "raised": 1846667.72,
       "currency": "EUR",
-      "percent": 3594
+      "percent": 3693
     },
     {
       "id": "gamefound:saltandpepper/the-book-women",
@@ -233,11 +251,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T15:00:00Z",
       "endDate": "2027-01-07T15:00:00Z",
-      "backers": 1761,
+      "backers": 1793,
       "goal": 15000,
-      "raised": 122066.49,
+      "raised": 124158.05,
       "currency": "EUR",
-      "percent": 814
+      "percent": 828
     },
     {
       "id": "gamefound:teetotum-game-studios/the-caroling-challenge",
@@ -251,11 +269,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T15:00:00Z",
       "endDate": "2026-12-18T19:00:00Z",
-      "backers": 66,
+      "backers": 71,
       "goal": 300,
-      "raised": 1988.37,
+      "raised": 2099.12,
       "currency": "EUR",
-      "percent": 663
+      "percent": 700
     },
     {
       "id": "gamefound:sumerian-games/the-final-curse-of-dracula",
@@ -287,11 +305,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T16:00:00Z",
       "endDate": "2026-12-19T05:59:00Z",
-      "backers": 756,
+      "backers": 802,
       "goal": 43000,
-      "raised": 80652.26,
+      "raised": 86679.57,
       "currency": "USD",
-      "percent": 188
+      "percent": 202
     },
     {
       "id": "retail:31619",
@@ -718,11 +736,11 @@
       "date": "2026-11-19",
       "startDate": "2026-11-19T16:00:00Z",
       "endDate": "2026-12-18T20:03:00Z",
-      "backers": 52,
+      "backers": 60,
       "goal": 3000,
-      "raised": 2856.8,
+      "raised": 3308,
       "currency": "EUR",
-      "percent": 95
+      "percent": 110
     },
     {
       "id": "retail:476086",
@@ -1412,24 +1430,6 @@
       "thumb2x": "https://cf.geekdo-images.com/os_krN26BZBhKxt07WDKJA__mediacard@2x/img/phhPAlvXSt1dzNXpQi7BLUZbHx0=/0x0:2907x1635/576x324/filters:strip_icc()/pic9759680.jpg",
       "url": "https://boardgamegeek.com/boardgame/280575/yin-yang",
       "date": "2026-11-18"
-    },
-    {
-      "id": "gamefound:gabe-barrett/joe-klipfel-presents-solo-game-of-the-month",
-      "source": "gamefound",
-      "title": "Joe Klipfel Presents [Solo Game of the Month]",
-      "subtitle": null,
-      "publisher": "Gabe-Barrett",
-      "blurb": "Best With 1 is ending 2026 with a bang! 4 great games; 4 collaborations of Joe Klipfel designs and Cole Munro-Chitty illustrations; 4 weeks of surprises, giveaways, and more 🙂",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13316/4296a6c6-2b46-46dd-b590-d27c07102281.png",
-      "url": "https://gamefound.com/projects/gabe-barrett/joe-klipfel-presents-solo-game-of-the-month",
-      "date": "2026-11-17",
-      "startDate": "2026-11-17T16:00:00Z",
-      "endDate": "2026-12-19T05:00:00Z",
-      "backers": 2746,
-      "goal": 5000,
-      "raised": 176300.93,
-      "currency": "USD",
-      "percent": 3526
     },
     {
       "id": "retail:452493",
