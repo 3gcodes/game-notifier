@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T14:57:17.660Z",
+  "updatedAt": "2026-12-19T14:03:55.054Z",
   "windowDays": 30,
   "sources": {
     "retail": {
@@ -11,18 +11,36 @@
     },
     "gamefound": {
       "ok": true,
-      "count": 19,
-      "rawCount": 23,
-      "fetchedAt": "2026-12-18T14:57:17.660Z"
+      "count": 17,
+      "rawCount": 19,
+      "fetchedAt": "2026-12-19T14:03:55.054Z"
     },
     "kickstarter": {
       "ok": true,
       "count": 0,
       "rawCount": 0,
-      "fetchedAt": "2026-12-18T14:57:17.660Z"
+      "fetchedAt": "2026-12-19T14:03:55.054Z"
     }
   },
   "items": [
+    {
+      "id": "gamefound:junkworldlarp/junkworld-gdr",
+      "source": "gamefound",
+      "title": "Junkworld GDR - Wreck Fight Survive",
+      "subtitle": null,
+      "publisher": "JUNKWORLD LARP & GDR",
+      "blurb": "Junkworld GDR: a post-apocalyptic role-playing game set in a devastated Italy. A lethal blend of RPG and tactical wargame, where scrap, improvised weapons, modified vehicles and brutal fights mean survival is never guaranteed.",
+      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/9832/ef6cabd0-d99c-4b43-9e0a-c6256da8aa4b.png",
+      "url": "https://gamefound.com/projects/junkworldlarp/junkworld-gdr",
+      "date": "2026-12-18",
+      "startDate": "2026-12-18T16:00:00Z",
+      "endDate": "2027-01-21T18:30:00Z",
+      "backers": 2,
+      "goal": 12000,
+      "raised": 138,
+      "currency": "EUR",
+      "percent": 1
+    },
     {
       "id": "gamefound:steinbock-brettspiele/Era-of-Pioneers",
       "source": "gamefound",
@@ -35,11 +53,11 @@
       "date": "2026-12-17",
       "startDate": "2026-12-17T16:00:00Z",
       "endDate": "2027-01-20T19:00:00Z",
-      "backers": 218,
+      "backers": 284,
       "goal": 5000,
-      "raised": 19354.23,
+      "raised": 25297.3,
       "currency": "EUR",
-      "percent": 387
+      "percent": 506
     },
     {
       "id": "gamefound:queti-tectonics/emberobsidian-protocol-new-faction-guardian-of-freedom",
@@ -53,11 +71,11 @@
       "date": "2026-12-15",
       "startDate": "2026-12-15T12:00:00Z",
       "endDate": "2027-01-15T12:00:00Z",
-      "backers": 197,
+      "backers": 216,
       "goal": 3000,
-      "raised": 47364.8,
+      "raised": 51964.8,
       "currency": "USD",
-      "percent": 1579
+      "percent": 1732
     },
     {
       "id": "gamefound:barmik-games/the-barmik-challenge",
@@ -66,7 +84,7 @@
       "subtitle": null,
       "publisher": "Barmik Games",
       "blurb": "A race to the castle for 2–10 players. Discover secret passages, overcome challenges and ruin your rivals' plans. You're not even safe when it's someone else's turn.",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13221/90f6b492-d7df-4052-b0ff-14c82e4ec10e.png",
+      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13221/14980c53-6805-484c-8db6-2395ce9c6777.png",
       "url": "https://gamefound.com/projects/barmik-games/the-barmik-challenge",
       "date": "2026-12-15",
       "startDate": "2026-12-15T16:00:00Z",
@@ -89,11 +107,11 @@
       "date": "2026-12-15",
       "startDate": "2026-12-15T11:15:00Z",
       "endDate": "2027-01-07T22:59:00Z",
-      "backers": 17,
+      "backers": 21,
       "goal": 3000,
-      "raised": 2210,
+      "raised": 2790,
       "currency": "EUR",
-      "percent": 74
+      "percent": 93
     },
     {
       "id": "gamefound:bobrium/bobrium",
@@ -161,11 +179,11 @@
       "date": "2026-12-08",
       "startDate": "2026-12-08T16:00:00Z",
       "endDate": "2026-12-23T20:00:00Z",
-      "backers": 1309,
+      "backers": 1335,
       "goal": 10000,
-      "raised": 228182.89,
+      "raised": 233144.34,
       "currency": "EUR",
-      "percent": 2282
+      "percent": 2331
     },
     {
       "id": "gamefound:masqueoca/crusade-and-revolution-definitive-edition",
@@ -179,11 +197,11 @@
       "date": "2026-12-02",
       "startDate": "2026-12-02T18:00:00Z",
       "endDate": "2026-12-22T18:00:00Z",
-      "backers": 652,
+      "backers": 668,
       "goal": 18750,
-      "raised": 62942.64,
+      "raised": 64432.04,
       "currency": "EUR",
-      "percent": 336
+      "percent": 344
     },
     {
       "id": "gamefound:yeast-games/all-cats-are-beautiful",
@@ -197,11 +215,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
       "endDate": "2026-12-20T20:00:00Z",
-      "backers": 134,
+      "backers": 153,
       "goal": 5000,
-      "raised": 4753.4,
+      "raised": 5435.4,
       "currency": "EUR",
-      "percent": 95
+      "percent": 109
     },
     {
       "id": "gamefound:besi/kingdoms-tcg--the-expansion",
@@ -233,11 +251,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
       "endDate": "2026-12-22T19:00:00Z",
-      "backers": 6470,
+      "backers": 6630,
       "goal": 50000,
-      "raised": 1846667.72,
+      "raised": 1898208.88,
       "currency": "EUR",
-      "percent": 3693
+      "percent": 3796
     },
     {
       "id": "gamefound:saltandpepper/the-book-women",
@@ -251,29 +269,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T15:00:00Z",
       "endDate": "2027-01-07T15:00:00Z",
-      "backers": 1793,
+      "backers": 1816,
       "goal": 15000,
-      "raised": 124158.05,
+      "raised": 125821.25,
       "currency": "EUR",
-      "percent": 828
-    },
-    {
-      "id": "gamefound:teetotum-game-studios/the-caroling-challenge",
-      "source": "gamefound",
-      "title": "The Caroling Challenge",
-      "subtitle": null,
-      "publisher": "Teetotum Game Studios",
-      "blurb": "Go door-to-door singing Christmas carols more clearly and in tune than anyone else. But be careful - the more you sing, the more grumpy neighbours will complain and try to stop you!",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13423/98984421-699f-4bcd-ba81-f637ddf40412.png",
-      "url": "https://gamefound.com/projects/teetotum-game-studios/the-caroling-challenge",
-      "date": "2026-12-01",
-      "startDate": "2026-12-01T15:00:00Z",
-      "endDate": "2026-12-18T19:00:00Z",
-      "backers": 71,
-      "goal": 300,
-      "raised": 2099.12,
-      "currency": "EUR",
-      "percent": 700
+      "percent": 839
     },
     {
       "id": "gamefound:sumerian-games/the-final-curse-of-dracula",
@@ -292,24 +292,6 @@
       "raised": 795.04,
       "currency": "GBP",
       "percent": 11
-    },
-    {
-      "id": "gamefound:skykingdomgames/the-waste-of-parts-siren-signals",
-      "source": "gamefound",
-      "title": "The Waste of Parts: Siren Signals",
-      "subtitle": null,
-      "publisher": "Sky Kingdom Games",
-      "blurb": "One evening. Countless paths. Command a giant Mech in a cooperative survival game for 1–5 players, now with branching narratives in Siren Signals. New and returning players welcome—get the base game and expansion!",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13247/bebb33f1-7130-40d8-b8c1-54534d577569.jpg",
-      "url": "https://gamefound.com/projects/skykingdomgames/the-waste-of-parts-siren-signals",
-      "date": "2026-12-01",
-      "startDate": "2026-12-01T16:00:00Z",
-      "endDate": "2026-12-19T05:59:00Z",
-      "backers": 802,
-      "goal": 43000,
-      "raised": 86679.57,
-      "currency": "USD",
-      "percent": 202
     },
     {
       "id": "retail:31619",
@@ -723,24 +705,6 @@
       "raised": 0,
       "currency": "EUR",
       "percent": 0
-    },
-    {
-      "id": "gamefound:ennemis-publics/ennemis-publics-premieres-extensions",
-      "source": "gamefound",
-      "title": "Ennemis Publics Premières Extensions",
-      "subtitle": null,
-      "publisher": "Ennemis Publics",
-      "blurb": "La toute première extension d'Ennemis Publics !!!\n3 paquets différents. 25 nouvelles illustrations . 4 nouveaux Boss pour tout bouleverser !\n\nJeu disponible uniquement en version française.",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13103/b09e229d-17bf-44ef-84f1-90efd265dd0e.jpg",
-      "url": "https://gamefound.com/projects/ennemis-publics/ennemis-publics-premieres-extensions",
-      "date": "2026-11-19",
-      "startDate": "2026-11-19T16:00:00Z",
-      "endDate": "2026-12-18T20:03:00Z",
-      "backers": 60,
-      "goal": 3000,
-      "raised": 3308,
-      "currency": "EUR",
-      "percent": 110
     },
     {
       "id": "retail:476086",
