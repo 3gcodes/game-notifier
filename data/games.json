@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:26:56.729Z",
+  "updatedAt": "2026-12-21T17:51:38.054Z",
   "windowDays": 30,
   "sources": {
     "retail": {
@@ -11,15 +11,15 @@
     },
     "gamefound": {
       "ok": true,
-      "count": 17,
-      "rawCount": 19,
-      "fetchedAt": "2026-12-20T14:26:56.729Z"
+      "count": 16,
+      "rawCount": 18,
+      "fetchedAt": "2026-12-21T17:51:38.054Z"
     },
     "kickstarter": {
       "ok": true,
       "count": 0,
       "rawCount": 0,
-      "fetchedAt": "2026-12-20T14:26:56.729Z"
+      "fetchedAt": "2026-12-21T17:51:38.054Z"
     }
   },
   "items": [
@@ -35,11 +35,11 @@
       "date": "2026-12-18",
       "startDate": "2026-12-18T16:00:00Z",
       "endDate": "2027-01-21T18:30:00Z",
-      "backers": 2,
+      "backers": 4,
       "goal": 12000,
-      "raised": 138,
+      "raised": 398,
       "currency": "EUR",
-      "percent": 1
+      "percent": 3
     },
     {
       "id": "gamefound:steinbock-brettspiele/Era-of-Pioneers",
@@ -53,11 +53,11 @@
       "date": "2026-12-17",
       "startDate": "2026-12-17T16:00:00Z",
       "endDate": "2027-01-20T19:00:00Z",
-      "backers": 318,
+      "backers": 356,
       "goal": 5000,
-      "raised": 28451.14,
+      "raised": 31801.74,
       "currency": "EUR",
-      "percent": 569
+      "percent": 636
     },
     {
       "id": "gamefound:queti-tectonics/emberobsidian-protocol-new-faction-guardian-of-freedom",
@@ -71,11 +71,11 @@
       "date": "2026-12-15",
       "startDate": "2026-12-15T12:00:00Z",
       "endDate": "2027-01-15T12:00:00Z",
-      "backers": 223,
+      "backers": 238,
       "goal": 3000,
-      "raised": 53544.8,
+      "raised": 57774.8,
       "currency": "USD",
-      "percent": 1785
+      "percent": 1926
     },
     {
       "id": "gamefound:barmik-games/the-barmik-challenge",
@@ -91,9 +91,9 @@
       "endDate": "2027-01-29T16:00:00Z",
       "backers": 13,
       "goal": 12000,
-      "raised": 559.19,
+      "raised": 480.51,
       "currency": "EUR",
-      "percent": 5
+      "percent": 4
     },
     {
       "id": "gamefound:akumastudio/tiny-dungeon-ed-10-aniversario",
@@ -107,11 +107,11 @@
       "date": "2026-12-15",
       "startDate": "2026-12-15T11:15:00Z",
       "endDate": "2027-01-07T22:59:00Z",
-      "backers": 22,
+      "backers": 23,
       "goal": 3000,
-      "raised": 2910,
+      "raised": 3030,
       "currency": "EUR",
-      "percent": 97
+      "percent": 101
     },
     {
       "id": "gamefound:bobrium/bobrium",
@@ -161,11 +161,11 @@
       "date": "2026-12-09",
       "startDate": "2026-12-09T14:00:00Z",
       "endDate": "2026-12-31T02:59:00Z",
-      "backers": 100,
+      "backers": 101,
       "goal": 100,
-      "raised": 10251.31,
+      "raised": 10428.31,
       "currency": "USD",
-      "percent": 10251
+      "percent": 10428
     },
     {
       "id": "gamefound:meeple-pug/dark-blood-anathema",
@@ -179,11 +179,11 @@
       "date": "2026-12-08",
       "startDate": "2026-12-08T16:00:00Z",
       "endDate": "2026-12-23T20:00:00Z",
-      "backers": 1373,
+      "backers": 1421,
       "goal": 10000,
-      "raised": 240514.77,
+      "raised": 249051.13,
       "currency": "EUR",
-      "percent": 2405
+      "percent": 2491
     },
     {
       "id": "gamefound:masqueoca/crusade-and-revolution-definitive-edition",
@@ -197,29 +197,11 @@
       "date": "2026-12-02",
       "startDate": "2026-12-02T18:00:00Z",
       "endDate": "2026-12-22T18:00:00Z",
-      "backers": 684,
+      "backers": 755,
       "goal": 18750,
-      "raised": 65944.24,
+      "raised": 73009.04,
       "currency": "EUR",
-      "percent": 352
-    },
-    {
-      "id": "gamefound:yeast-games/all-cats-are-beautiful",
-      "source": "gamefound",
-      "title": "All Cats are Beautiful",
-      "subtitle": null,
-      "publisher": "Yeast Games",
-      "blurb": "Inspired by Orwell's 1984, All Cats Are Beautiful is a game where players control working-class districts, influence rival revolutionary factions, and compete to get their own neighbourhood spruced up after the revolution.",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/8304/9ac3c711-ba0c-4361-a6a2-83a614367f59.png",
-      "url": "https://gamefound.com/projects/yeast-games/all-cats-are-beautiful",
-      "date": "2026-12-01",
-      "startDate": "2026-12-01T17:00:00Z",
-      "endDate": "2026-12-20T20:00:00Z",
-      "backers": 159,
-      "goal": 5000,
-      "raised": 5664,
-      "currency": "EUR",
-      "percent": 113
+      "percent": 389
     },
     {
       "id": "gamefound:besi/kingdoms-tcg--the-expansion",
@@ -251,11 +233,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
       "endDate": "2026-12-22T19:00:00Z",
-      "backers": 6852,
+      "backers": 7446,
       "goal": 50000,
-      "raised": 1962580.66,
+      "raised": 2130551.1,
       "currency": "EUR",
-      "percent": 3925
+      "percent": 4261
     },
     {
       "id": "gamefound:saltandpepper/the-book-women",
@@ -269,11 +251,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T15:00:00Z",
       "endDate": "2027-01-07T15:00:00Z",
-      "backers": 1832,
+      "backers": 1859,
       "goal": 15000,
-      "raised": 127114.25,
+      "raised": 129418.61,
       "currency": "EUR",
-      "percent": 847
+      "percent": 863
     },
     {
       "id": "gamefound:sumerian-games/the-final-curse-of-dracula",
