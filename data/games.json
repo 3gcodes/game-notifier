@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:49:23.349Z",
+  "updatedAt": "2026-12-23T15:44:43.278Z",
   "windowDays": 30,
   "sources": {
     "retail": {
@@ -11,15 +11,15 @@
     },
     "gamefound": {
       "ok": true,
-      "count": 16,
-      "rawCount": 18,
-      "fetchedAt": "2026-12-22T15:49:23.349Z"
+      "count": 14,
+      "rawCount": 16,
+      "fetchedAt": "2026-12-23T15:44:43.278Z"
     },
     "kickstarter": {
       "ok": true,
       "count": 0,
       "rawCount": 0,
-      "fetchedAt": "2026-12-22T15:49:23.349Z"
+      "fetchedAt": "2026-12-23T15:44:43.278Z"
     }
   },
   "items": [
@@ -53,11 +53,11 @@
       "date": "2026-12-17",
       "startDate": "2026-12-17T16:00:00Z",
       "endDate": "2027-01-20T19:00:00Z",
-      "backers": 370,
+      "backers": 393,
       "goal": 5000,
-      "raised": 33078.95,
+      "raised": 34965.12,
       "currency": "EUR",
-      "percent": 662
+      "percent": 699
     },
     {
       "id": "gamefound:queti-tectonics/emberobsidian-protocol-new-faction-guardian-of-freedom",
@@ -71,11 +71,11 @@
       "date": "2026-12-15",
       "startDate": "2026-12-15T12:00:00Z",
       "endDate": "2027-01-15T12:00:00Z",
-      "backers": 246,
+      "backers": 261,
       "goal": 3000,
-      "raised": 59545.1,
+      "raised": 63167.4,
       "currency": "USD",
-      "percent": 1985
+      "percent": 2106
     },
     {
       "id": "gamefound:barmik-games/the-barmik-challenge",
@@ -161,11 +161,11 @@
       "date": "2026-12-09",
       "startDate": "2026-12-09T14:00:00Z",
       "endDate": "2026-12-31T02:59:00Z",
-      "backers": 102,
+      "backers": 106,
       "goal": 100,
-      "raised": 10438.31,
+      "raised": 10813.31,
       "currency": "USD",
-      "percent": 10438
+      "percent": 10813
     },
     {
       "id": "gamefound:meeple-pug/dark-blood-anathema",
@@ -179,29 +179,11 @@
       "date": "2026-12-08",
       "startDate": "2026-12-08T16:00:00Z",
       "endDate": "2026-12-23T20:00:00Z",
-      "backers": 1536,
+      "backers": 1672,
       "goal": 10000,
-      "raised": 269038.74,
+      "raised": 296065.89,
       "currency": "EUR",
-      "percent": 2690
-    },
-    {
-      "id": "gamefound:masqueoca/crusade-and-revolution-definitive-edition",
-      "source": "gamefound",
-      "title": "Crusade and Revolution Definitive Edition",
-      "subtitle": null,
-      "publisher": "Masqueoca",
-      "blurb": "Crusade and Revolution Definitive Edition is a card-driven point-to-point movement strategic-operational wargame that covers all the Spanish Civil War (1936-1939). Based on Ted Raicer’s Paths of Glory.",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/11733/fb7e3736-87d1-4a0d-8fb0-8c15dc682fa7.png",
-      "url": "https://gamefound.com/projects/masqueoca/crusade-and-revolution-definitive-edition",
-      "date": "2026-12-02",
-      "startDate": "2026-12-02T18:00:00Z",
-      "endDate": "2026-12-22T18:00:00Z",
-      "backers": 847,
-      "goal": 18750,
-      "raised": 82011.74,
-      "currency": "EUR",
-      "percent": 437
+      "percent": 2961
     },
     {
       "id": "gamefound:besi/kingdoms-tcg--the-expansion",
@@ -232,12 +214,12 @@
       "url": "https://gamefound.com/projects/awaken-realms/scoundrels",
       "date": "2026-12-01",
       "startDate": "2026-12-01T17:00:00Z",
-      "endDate": "2026-12-22T19:00:00Z",
-      "backers": 8421,
+      "endDate": "2026-12-23T15:50:26.247Z",
+      "backers": 9634,
       "goal": 50000,
-      "raised": 2419835.27,
+      "raised": 2796389.18,
       "currency": "EUR",
-      "percent": 4840
+      "percent": 5593
     },
     {
       "id": "gamefound:saltandpepper/the-book-women",
@@ -251,11 +233,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T15:00:00Z",
       "endDate": "2027-01-07T15:00:00Z",
-      "backers": 1896,
+      "backers": 1954,
       "goal": 15000,
-      "raised": 132215.17,
+      "raised": 136167.17,
       "currency": "EUR",
-      "percent": 881
+      "percent": 908
     },
     {
       "id": "gamefound:sumerian-games/the-final-curse-of-dracula",
@@ -667,24 +649,6 @@
       "backers": 1,
       "goal": 500,
       "raised": 13.2,
-      "currency": "EUR",
-      "percent": 3
-    },
-    {
-      "id": "gamefound:davidzxgame/playland-stars",
-      "source": "gamefound",
-      "title": "Playland entertainment",
-      "subtitle": null,
-      "publisher": "Davidzxgame",
-      "blurb": "Survive 5 terrifying nights in Playland Entertainment. Defend yourself against dangerous animatronics, explore a mysterious facility, solve puzzles, and uncover its dark secrets. Can you survive until morning?",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13510/effe6e73-d220-43e8-8c53-43f388330d7d.png",
-      "url": "https://gamefound.com/projects/davidzxgame/playland-stars",
-      "date": "2026-11-23",
-      "startDate": "2026-11-23T08:49:00Z",
-      "endDate": "2026-12-23T08:49:00Z",
-      "backers": 1,
-      "goal": 999,
-      "raised": 25,
       "currency": "EUR",
       "percent": 3
     },
