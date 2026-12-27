@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T14:51:59.667Z",
+  "updatedAt": "2026-12-27T15:16:31.327Z",
   "windowDays": 30,
   "sources": {
     "retail": {
@@ -13,13 +13,13 @@
       "ok": true,
       "count": 11,
       "rawCount": 14,
-      "fetchedAt": "2026-12-26T14:51:59.667Z"
+      "fetchedAt": "2026-12-27T15:16:31.327Z"
     },
     "kickstarter": {
       "ok": true,
       "count": 0,
       "rawCount": 0,
-      "fetchedAt": "2026-12-26T14:51:59.667Z"
+      "fetchedAt": "2026-12-27T15:16:31.327Z"
     }
   },
   "items": [
@@ -53,11 +53,11 @@
       "date": "2026-12-17",
       "startDate": "2026-12-17T16:00:00Z",
       "endDate": "2027-01-20T19:00:00Z",
-      "backers": 437,
+      "backers": 453,
       "goal": 5000,
-      "raised": 38409.57,
+      "raised": 39515.18,
       "currency": "EUR",
-      "percent": 768
+      "percent": 790
     },
     {
       "id": "gamefound:queti-tectonics/emberobsidian-protocol-new-faction-guardian-of-freedom",
@@ -71,11 +71,11 @@
       "date": "2026-12-15",
       "startDate": "2026-12-15T12:00:00Z",
       "endDate": "2027-01-15T12:00:00Z",
-      "backers": 284,
+      "backers": 291,
       "goal": 3000,
-      "raised": 69068.2,
+      "raised": 70934.6,
       "currency": "USD",
-      "percent": 2302
+      "percent": 2364
     },
     {
       "id": "gamefound:barmik-games/the-barmik-challenge",
@@ -107,7 +107,7 @@
       "date": "2026-12-15",
       "startDate": "2026-12-15T11:15:00Z",
       "endDate": "2027-01-07T22:59:00Z",
-      "backers": 23,
+      "backers": 22,
       "goal": 3000,
       "raised": 3030,
       "currency": "EUR",
@@ -163,9 +163,9 @@
       "endDate": "2026-12-31T02:59:00Z",
       "backers": 113,
       "goal": 100,
-      "raised": 11560.39,
+      "raised": 11556.39,
       "currency": "USD",
-      "percent": 11560
+      "percent": 11556
     },
     {
       "id": "gamefound:besi/kingdoms-tcg--the-expansion",
@@ -197,11 +197,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T15:00:00Z",
       "endDate": "2027-01-07T15:00:00Z",
-      "backers": 2019,
+      "backers": 2031,
       "goal": 15000,
-      "raised": 140875.77,
+      "raised": 142425.09,
       "currency": "EUR",
-      "percent": 939
+      "percent": 950
     },
     {
       "id": "gamefound:sumerian-games/the-final-curse-of-dracula",
