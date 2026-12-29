@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T18:56:20.195Z",
+  "updatedAt": "2026-12-29T16:29:10.668Z",
   "windowDays": 30,
   "sources": {
     "retail": {
@@ -11,18 +11,36 @@
     },
     "gamefound": {
       "ok": true,
-      "count": 11,
-      "rawCount": 14,
-      "fetchedAt": "2026-12-28T18:56:20.195Z"
+      "count": 12,
+      "rawCount": 15,
+      "fetchedAt": "2026-12-29T16:29:10.668Z"
     },
     "kickstarter": {
       "ok": true,
       "count": 0,
       "rawCount": 0,
-      "fetchedAt": "2026-12-28T18:56:20.195Z"
+      "fetchedAt": "2026-12-29T16:29:10.668Z"
     }
   },
   "items": [
+    {
+      "id": "gamefound:giochix/today-ji",
+      "source": "gamefound",
+      "title": "Todai-ji",
+      "subtitle": null,
+      "publisher": "giochix",
+      "blurb": "In 710, Emperor Shomu ordered the construction of the Todai-ji Temple in Nara. It was a colossal undertaking that would consume all the Empire's resources, triggering an unprecedented economic crisis. Will you be able to find the necessary resources and meet the deadline?",
+      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/8568/26e33007-d003-4155-b0d2-8c577f2c6e46.jpg",
+      "url": "https://gamefound.com/projects/giochix/today-ji",
+      "date": "2026-12-29",
+      "startDate": "2026-12-29T15:30:00Z",
+      "endDate": "2027-01-21T16:30:00Z",
+      "backers": 75,
+      "goal": 3000,
+      "raised": 4030.18,
+      "currency": "EUR",
+      "percent": 134
+    },
     {
       "id": "gamefound:junkworldlarp/junkworld-gdr",
       "source": "gamefound",
@@ -53,11 +71,11 @@
       "date": "2026-12-17",
       "startDate": "2026-12-17T16:00:00Z",
       "endDate": "2027-01-20T19:00:00Z",
-      "backers": 470,
+      "backers": 485,
       "goal": 5000,
-      "raised": 40727.62,
+      "raised": 41935.1,
       "currency": "EUR",
-      "percent": 815
+      "percent": 839
     },
     {
       "id": "gamefound:queti-tectonics/emberobsidian-protocol-new-faction-guardian-of-freedom",
@@ -71,11 +89,11 @@
       "date": "2026-12-15",
       "startDate": "2026-12-15T12:00:00Z",
       "endDate": "2027-01-15T12:00:00Z",
-      "backers": 298,
+      "backers": 307,
       "goal": 3000,
-      "raised": 72372.3,
+      "raised": 74669.8,
       "currency": "USD",
-      "percent": 2412
+      "percent": 2489
     },
     {
       "id": "gamefound:barmik-games/the-barmik-challenge",
@@ -161,11 +179,11 @@
       "date": "2026-12-09",
       "startDate": "2026-12-09T14:00:00Z",
       "endDate": "2026-12-31T02:59:00Z",
-      "backers": 115,
+      "backers": 120,
       "goal": 100,
-      "raised": 11758.39,
+      "raised": 12302.05,
       "currency": "USD",
-      "percent": 11758
+      "percent": 12302
     },
     {
       "id": "gamefound:besi/kingdoms-tcg--the-expansion",
@@ -179,11 +197,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T21:30:00Z",
       "endDate": "2027-01-01T03:29:00Z",
-      "backers": 9,
+      "backers": 12,
       "goal": 6000,
-      "raised": 5065.64,
+      "raised": 6004.03,
       "currency": "CAD",
-      "percent": 84
+      "percent": 100
     },
     {
       "id": "gamefound:saltandpepper/the-book-women",
@@ -197,11 +215,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T15:00:00Z",
       "endDate": "2027-01-07T15:00:00Z",
-      "backers": 2061,
+      "backers": 2073,
       "goal": 15000,
-      "raised": 144736.81,
+      "raised": 145939.93,
       "currency": "EUR",
-      "percent": 965
+      "percent": 973
     },
     {
       "id": "gamefound:sumerian-games/the-final-curse-of-dracula",
