@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:29:10.668Z",
+  "updatedAt": "2026-12-30T15:59:52.964Z",
   "windowDays": 30,
   "sources": {
     "retail": {
@@ -13,13 +13,13 @@
       "ok": true,
       "count": 12,
       "rawCount": 15,
-      "fetchedAt": "2026-12-29T16:29:10.668Z"
+      "fetchedAt": "2026-12-30T15:59:52.964Z"
     },
     "kickstarter": {
       "ok": true,
       "count": 0,
       "rawCount": 0,
-      "fetchedAt": "2026-12-29T16:29:10.668Z"
+      "fetchedAt": "2026-12-30T15:59:52.964Z"
     }
   },
   "items": [
@@ -35,11 +35,11 @@
       "date": "2026-12-29",
       "startDate": "2026-12-29T15:30:00Z",
       "endDate": "2027-01-21T16:30:00Z",
-      "backers": 75,
+      "backers": 224,
       "goal": 3000,
-      "raised": 4030.18,
+      "raised": 12171.11,
       "currency": "EUR",
-      "percent": 134
+      "percent": 406
     },
     {
       "id": "gamefound:junkworldlarp/junkworld-gdr",
@@ -71,11 +71,11 @@
       "date": "2026-12-17",
       "startDate": "2026-12-17T16:00:00Z",
       "endDate": "2027-01-20T19:00:00Z",
-      "backers": 485,
+      "backers": 497,
       "goal": 5000,
-      "raised": 41935.1,
+      "raised": 42944.12,
       "currency": "EUR",
-      "percent": 839
+      "percent": 859
     },
     {
       "id": "gamefound:queti-tectonics/emberobsidian-protocol-new-faction-guardian-of-freedom",
@@ -89,11 +89,11 @@
       "date": "2026-12-15",
       "startDate": "2026-12-15T12:00:00Z",
       "endDate": "2027-01-15T12:00:00Z",
-      "backers": 307,
+      "backers": 314,
       "goal": 3000,
-      "raised": 74669.8,
+      "raised": 76719.8,
       "currency": "USD",
-      "percent": 2489
+      "percent": 2557
     },
     {
       "id": "gamefound:barmik-games/the-barmik-challenge",
@@ -107,9 +107,9 @@
       "date": "2026-12-15",
       "startDate": "2026-12-15T16:00:00Z",
       "endDate": "2027-01-29T16:00:00Z",
-      "backers": 13,
+      "backers": 12,
       "goal": 12000,
-      "raised": 480.51,
+      "raised": 455.51,
       "currency": "EUR",
       "percent": 4
     },
@@ -179,11 +179,11 @@
       "date": "2026-12-09",
       "startDate": "2026-12-09T14:00:00Z",
       "endDate": "2026-12-31T02:59:00Z",
-      "backers": 120,
+      "backers": 133,
       "goal": 100,
-      "raised": 12302.05,
+      "raised": 13830.85,
       "currency": "USD",
-      "percent": 12302
+      "percent": 13831
     },
     {
       "id": "gamefound:besi/kingdoms-tcg--the-expansion",
@@ -197,11 +197,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T21:30:00Z",
       "endDate": "2027-01-01T03:29:00Z",
-      "backers": 12,
+      "backers": 14,
       "goal": 6000,
-      "raised": 6004.03,
+      "raised": 6241.17,
       "currency": "CAD",
-      "percent": 100
+      "percent": 104
     },
     {
       "id": "gamefound:saltandpepper/the-book-women",
@@ -215,11 +215,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T15:00:00Z",
       "endDate": "2027-01-07T15:00:00Z",
-      "backers": 2073,
+      "backers": 2106,
       "goal": 15000,
-      "raised": 145939.93,
+      "raised": 148308.23,
       "currency": "EUR",
-      "percent": 973
+      "percent": 989
     },
     {
       "id": "gamefound:sumerian-games/the-final-curse-of-dracula",
@@ -233,11 +233,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T14:00:00Z",
       "endDate": "2027-01-14T00:00:00Z",
-      "backers": 28,
+      "backers": 29,
       "goal": 7000,
-      "raised": 857.2,
+      "raised": 888.4,
       "currency": "GBP",
-      "percent": 12
+      "percent": 13
     },
     {
       "id": "retail:31619",
