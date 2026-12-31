@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:59:52.964Z",
+  "updatedAt": "2026-12-31T16:19:17.312Z",
   "windowDays": 30,
   "sources": {
     "retail": {
@@ -11,15 +11,15 @@
     },
     "gamefound": {
       "ok": true,
-      "count": 12,
-      "rawCount": 15,
-      "fetchedAt": "2026-12-30T15:59:52.964Z"
+      "count": 9,
+      "rawCount": 14,
+      "fetchedAt": "2026-12-31T16:19:17.312Z"
     },
     "kickstarter": {
       "ok": true,
       "count": 0,
       "rawCount": 0,
-      "fetchedAt": "2026-12-30T15:59:52.964Z"
+      "fetchedAt": "2026-12-31T16:19:17.312Z"
     }
   },
   "items": [
@@ -35,11 +35,11 @@
       "date": "2026-12-29",
       "startDate": "2026-12-29T15:30:00Z",
       "endDate": "2027-01-21T16:30:00Z",
-      "backers": 224,
+      "backers": 259,
       "goal": 3000,
-      "raised": 12171.11,
+      "raised": 14045.18,
       "currency": "EUR",
-      "percent": 406
+      "percent": 468
     },
     {
       "id": "gamefound:junkworldlarp/junkworld-gdr",
@@ -71,11 +71,11 @@
       "date": "2026-12-17",
       "startDate": "2026-12-17T16:00:00Z",
       "endDate": "2027-01-20T19:00:00Z",
-      "backers": 497,
+      "backers": 516,
       "goal": 5000,
-      "raised": 42944.12,
+      "raised": 44047.99,
       "currency": "EUR",
-      "percent": 859
+      "percent": 881
     },
     {
       "id": "gamefound:queti-tectonics/emberobsidian-protocol-new-faction-guardian-of-freedom",
@@ -89,11 +89,11 @@
       "date": "2026-12-15",
       "startDate": "2026-12-15T12:00:00Z",
       "endDate": "2027-01-15T12:00:00Z",
-      "backers": 314,
+      "backers": 323,
       "goal": 3000,
-      "raised": 76719.8,
+      "raised": 78189.1,
       "currency": "USD",
-      "percent": 2557
+      "percent": 2606
     },
     {
       "id": "gamefound:barmik-games/the-barmik-challenge",
@@ -168,24 +168,6 @@
       "percent": 53
     },
     {
-      "id": "gamefound:bgbureau/orchestra",
-      "source": "gamefound",
-      "title": "ORCHESTRA",
-      "subtitle": null,
-      "publisher": "Board Game Bureau",
-      "blurb": "Orchestra is a Brazilian board game by BG Bureau that mixes strategy, culture, and classical music. Players manage a Music Academy and compete to attract the largest audience to the Grand Theater. For 1-4 players.",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/11770/f2092f8c-c75c-40f7-9c47-d4c4e961c3f3.png",
-      "url": "https://gamefound.com/projects/bgbureau/orchestra",
-      "date": "2026-12-09",
-      "startDate": "2026-12-09T14:00:00Z",
-      "endDate": "2026-12-31T02:59:00Z",
-      "backers": 133,
-      "goal": 100,
-      "raised": 13830.85,
-      "currency": "USD",
-      "percent": 13831
-    },
-    {
       "id": "gamefound:besi/kingdoms-tcg--the-expansion",
       "source": "gamefound",
       "title": "KINGDOMS TCG | EXPANDED DOMAIN",
@@ -197,47 +179,11 @@
       "date": "2026-12-01",
       "startDate": "2026-12-01T21:30:00Z",
       "endDate": "2027-01-01T03:29:00Z",
-      "backers": 14,
+      "backers": 17,
       "goal": 6000,
-      "raised": 6241.17,
+      "raised": 6739.62,
       "currency": "CAD",
-      "percent": 104
-    },
-    {
-      "id": "gamefound:saltandpepper/the-book-women",
-      "source": "gamefound",
-      "title": "The Book Women",
-      "subtitle": null,
-      "publisher": "SaltandPepper",
-      "blurb": "Become one of the legendary Book Women who carried books on horseback through Appalachia during the Great Depression. Deliver books, build libraries, and support local communities in this strategic 1–4 player eurogame.",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/11564/a0cfed23-1b53-4c59-99e8-c2a3e28ab19e.jpg",
-      "url": "https://gamefound.com/projects/saltandpepper/the-book-women",
-      "date": "2026-12-01",
-      "startDate": "2026-12-01T15:00:00Z",
-      "endDate": "2027-01-07T15:00:00Z",
-      "backers": 2106,
-      "goal": 15000,
-      "raised": 148308.23,
-      "currency": "EUR",
-      "percent": 989
-    },
-    {
-      "id": "gamefound:sumerian-games/the-final-curse-of-dracula",
-      "source": "gamefound",
-      "title": "The Final Curse of Dracula",
-      "subtitle": null,
-      "publisher": "Sumerian Games",
-      "blurb": "A 1 vs All party game of hidden roles where you have to find out who Dracula is and kill him before he turns everyone else into Vampires.",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/5895/bb46693f-0e1a-4533-9f89-0477a71a35a3.jpg",
-      "url": "https://gamefound.com/projects/sumerian-games/the-final-curse-of-dracula",
-      "date": "2026-12-01",
-      "startDate": "2026-12-01T14:00:00Z",
-      "endDate": "2027-01-14T00:00:00Z",
-      "backers": 29,
-      "goal": 7000,
-      "raised": 888.4,
-      "currency": "GBP",
-      "percent": 13
+      "percent": 112
     },
     {
       "id": "retail:31619",
