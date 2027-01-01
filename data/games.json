@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:19:17.312Z",
+  "updatedAt": "2027-01-01T16:36:20.667Z",
   "windowDays": 30,
   "sources": {
     "retail": {
@@ -11,15 +11,15 @@
     },
     "gamefound": {
       "ok": true,
-      "count": 9,
-      "rawCount": 14,
-      "fetchedAt": "2026-12-31T16:19:17.312Z"
+      "count": 8,
+      "rawCount": 11,
+      "fetchedAt": "2027-01-01T16:36:20.667Z"
     },
     "kickstarter": {
       "ok": true,
       "count": 0,
       "rawCount": 0,
-      "fetchedAt": "2026-12-31T16:19:17.312Z"
+      "fetchedAt": "2027-01-01T16:36:20.667Z"
     }
   },
   "items": [
@@ -35,11 +35,11 @@
       "date": "2026-12-29",
       "startDate": "2026-12-29T15:30:00Z",
       "endDate": "2027-01-21T16:30:00Z",
-      "backers": 259,
+      "backers": 278,
       "goal": 3000,
-      "raised": 14045.18,
+      "raised": 15173.39,
       "currency": "EUR",
-      "percent": 468
+      "percent": 506
     },
     {
       "id": "gamefound:junkworldlarp/junkworld-gdr",
@@ -71,11 +71,11 @@
       "date": "2026-12-17",
       "startDate": "2026-12-17T16:00:00Z",
       "endDate": "2027-01-20T19:00:00Z",
-      "backers": 516,
+      "backers": 526,
       "goal": 5000,
-      "raised": 44047.99,
+      "raised": 44858.73,
       "currency": "EUR",
-      "percent": 881
+      "percent": 897
     },
     {
       "id": "gamefound:queti-tectonics/emberobsidian-protocol-new-faction-guardian-of-freedom",
@@ -89,11 +89,11 @@
       "date": "2026-12-15",
       "startDate": "2026-12-15T12:00:00Z",
       "endDate": "2027-01-15T12:00:00Z",
-      "backers": 323,
+      "backers": 330,
       "goal": 3000,
-      "raised": 78189.1,
+      "raised": 80004.1,
       "currency": "USD",
-      "percent": 2606
+      "percent": 2667
     },
     {
       "id": "gamefound:barmik-games/the-barmik-challenge",
@@ -109,7 +109,7 @@
       "endDate": "2027-01-29T16:00:00Z",
       "backers": 12,
       "goal": 12000,
-      "raised": 455.51,
+      "raised": 441.51,
       "currency": "EUR",
       "percent": 4
     },
@@ -125,9 +125,9 @@
       "date": "2026-12-15",
       "startDate": "2026-12-15T11:15:00Z",
       "endDate": "2027-01-07T22:59:00Z",
-      "backers": 22,
+      "backers": 23,
       "goal": 3000,
-      "raised": 3030,
+      "raised": 3045,
       "currency": "EUR",
       "percent": 101
     },
@@ -166,24 +166,6 @@
       "raised": 1059.2,
       "currency": "CAD",
       "percent": 53
-    },
-    {
-      "id": "gamefound:besi/kingdoms-tcg--the-expansion",
-      "source": "gamefound",
-      "title": "KINGDOMS TCG | EXPANDED DOMAIN",
-      "subtitle": null,
-      "publisher": "B-E-S-I / Jacob Blake / John Kingdoms",
-      "blurb": "FEEL LIKE A TRUE KING OR QUEEN! | CHOOSE YOUR FACTIONS! | COMMAND YOUR ROYAL COURT! |  GROW YOUR KINGDOM BY COLLECTING CARDS! | DEFEAT YOUR FRIENDS! | THE CHOICE IS YOURS IN THIS TRADITIONAL TRADING CARD GAME!",
-      "thumb": "https://imgcdn.gamefound.com/projectimage/projects/13041/da5d4ce4-97b0-4b2f-aa1d-c630622bd5a3.png",
-      "url": "https://gamefound.com/projects/besi/kingdoms-tcg--the-expansion",
-      "date": "2026-12-01",
-      "startDate": "2026-12-01T21:30:00Z",
-      "endDate": "2027-01-01T03:29:00Z",
-      "backers": 17,
-      "goal": 6000,
-      "raised": 6739.62,
-      "currency": "CAD",
-      "percent": 112
     },
     {
       "id": "retail:31619",
